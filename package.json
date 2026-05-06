@@ -1,26 +1,35 @@
 {
-  "name": "command",
-  "version": "0.1.0",
+  "name": "command-f161",
+  "version": "2.0.0",
   "private": true,
+  "description": "Free open revision tool for OCR Cambridge Technical Level 3 IT — Unit F161 (Developing Application Software).",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/prebake-revision.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "deploy:surge": "npm run build && surge ./out command-f161.surge.sh"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
+    "next": "14.2.35",
+    "next-themes": "^0.4.6",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.35"
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwind-merge": "^3.5.0"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.35"
+    "typescript": "^5"
   }
 }

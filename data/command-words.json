@@ -1,0 +1,95 @@
+{
+  "words": [
+    {
+      "word": "State",
+      "marks": "1–2 marks",
+      "what": "Give a clear, brief fact or definition.",
+      "how": "One sentence per mark. No explanation, no example needed.",
+      "example": "State two methods of authentication. (2 marks) → 'Passwords. Biometrics.'"
+    },
+    {
+      "word": "Identify",
+      "marks": "1–2 marks",
+      "what": "Pick out or name specific items.",
+      "how": "List the items asked for — no detail required, but be precise.",
+      "example": "Identify three storage types used in cloud computing. (3 marks) → 'File storage, object storage, block storage.'"
+    },
+    {
+      "word": "Define",
+      "marks": "1–2 marks",
+      "what": "Give the precise meaning of a term.",
+      "how": "Use exam-style key words. One clean sentence is enough.",
+      "example": "Define 'data at rest'. (2 marks) → 'Data stored on a long-term medium that is not currently being processed or transmitted.'"
+    },
+    {
+      "word": "Outline",
+      "marks": "2–4 marks",
+      "what": "Brief summary — main features only, no deep detail.",
+      "how": "List or 1–2 short sentences per point. Do NOT just list as in 'identify' — give a small bit of context.",
+      "example": "Outline the role of an API. (2 marks) → 'An API is a set of rules letting two pieces of software talk. It defines endpoints (URLs) and the methods (GET, POST) clients call.'"
+    },
+    {
+      "word": "Describe",
+      "marks": "2–6 marks",
+      "what": "Give detail about characteristics, features or processes.",
+      "how": "Make a point, then DEVELOP it. Two-sentence pattern: '[Feature]. [What it does / why it matters].' One mark for point + one for development.",
+      "example": "Describe two factors when choosing a cloud deployment model. (4 marks)"
+    },
+    {
+      "word": "Explain",
+      "marks": "3–8 marks",
+      "what": "Give REASONS or CAUSES — answer the 'why' or 'how'.",
+      "how": "State point → because/which means/so that → impact. Examiners look for cause-effect logic, not just description.",
+      "example": "Explain why HTTPS is preferred over HTTP. (4 marks) → 'HTTPS encrypts traffic with TLS, which means attackers on shared Wi-Fi cannot read sensitive data, so user passwords and card numbers stay confidential.'"
+    },
+    {
+      "word": "Compare",
+      "marks": "4–6 marks",
+      "what": "Identify similarities AND differences between two things.",
+      "how": "Use comparison phrases ('whereas', 'in contrast', 'similarly'). Address BOTH items in each point — never describe just one.",
+      "example": "Compare TCP and UDP. (4 marks)"
+    },
+    {
+      "word": "Discuss",
+      "marks": "8–12 marks",
+      "what": "Present several viewpoints or factors with supporting reasoning.",
+      "how": "Cover BOTH sides (advantages + disadvantages, OR multiple options), use examples, and reach a balanced conclusion. Structure with paragraphs — don't bullet-point an extended answer.",
+      "example": "Discuss the merits of a hybrid cloud for a UK retailer. (10 marks)"
+    },
+    {
+      "word": "Evaluate",
+      "marks": "8–12 marks",
+      "what": "Weigh up — make a JUDGEMENT supported by evidence.",
+      "how": "Cover strengths AND weaknesses, use specific examples, and finish with a clear conclusion stating WHICH is better and WHY (or 'depends on X').",
+      "example": "Evaluate the use of biometric authentication in a banking app. (10 marks)"
+    },
+    {
+      "word": "Justify",
+      "marks": "4–10 marks",
+      "what": "Give reasons WHY something is the right choice.",
+      "how": "State the choice → give 2–3 specific reasons → link each reason back to the scenario. No need to argue against — just defend the position with evidence.",
+      "example": "A small startup is choosing storage. Justify the use of public cloud. (6 marks)"
+    },
+    {
+      "word": "Analyse",
+      "marks": "6–10 marks",
+      "what": "Break down a topic into parts and examine each.",
+      "how": "Identify components → explain how they relate / interact → draw inferences. Don't just describe; show how the parts fit.",
+      "example": "Analyse how the three states of data require different protections. (8 marks)"
+    },
+    {
+      "word": "Suggest",
+      "marks": "2–6 marks",
+      "what": "Propose a sensible answer where multiple are possible.",
+      "how": "Give a clear recommendation, briefly justified. Examiners accept reasonable alternatives.",
+      "example": "Suggest TWO security measures appropriate for a hospital app. (4 marks)"
+    },
+    {
+      "word": "Calculate",
+      "marks": "varies",
+      "what": "Work out a numerical answer.",
+      "how": "Show formula → substitution → working → final answer with correct UNITS.",
+      "example": "Calculate the time to download 200MB at 50 Mbps. → t = size/rate = (200×8) / 50 = 32 seconds."
+    }
+  ]
+}

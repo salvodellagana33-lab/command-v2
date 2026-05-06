@@ -1,0 +1,750 @@
+{
+  "questions": [
+    {
+      "id":"ta1-e1","topic":"TA1","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two factors a developer should consider when choosing between a desktop, web or mobile platform for a new application. [4]",
+      "markScheme":[
+        "1 mark for identifying factor 1 (e.g. target audience and devices used)",
+        "1 mark for development of factor 1 (e.g. if mostly desktop users, web/desktop is appropriate)",
+        "1 mark for identifying factor 2 (e.g. need for offline use / hardware access / cost)",
+        "1 mark for development of factor 2 (e.g. mobile apps can use camera and GPS, web cannot easily)"
+      ],
+      "modelAnswer":"One factor is the target audience and the devices they use — if most users are on smartphones, a mobile or hybrid platform is appropriate, whereas a desktop platform would limit reach. A second factor is the need for hardware access; mobile platforms expose GPS, camera and accelerometer through APIs, so a delivery-tracking app would benefit from a mobile build, while a web platform would have to fall back to limited browser permissions."
+    },
+    {
+      "id":"ta1-e2","topic":"TA1","type":"short","marks":4,"commandWord":"Compare",
+      "question":"Compare HDD and SSD storage. [4]",
+      "markScheme":[
+        "1 mark for identifying a difference (e.g. moving parts vs flash memory)",
+        "1 mark for performance comparison (SSD faster read/write)",
+        "1 mark for cost/capacity comparison (HDD cheaper per GB / larger capacity)",
+        "1 mark for context of use (SSD for OS/apps, HDD for bulk storage)"
+      ],
+      "modelAnswer":"HDDs use spinning magnetic platters and a moving read/write head, whereas SSDs use solid-state flash memory with no moving parts. SSDs are significantly faster on both reads and writes and are more shock-resistant, but cost more per gigabyte. HDDs remain cheaper for high-capacity bulk storage. Most modern computers use an SSD for the operating system and frequently used applications, with an HDD for archived files and media."
+    },
+    {
+      "id":"ta1-e3","topic":"TA1","type":"short","marks":2,"commandWord":"State",
+      "question":"State two characteristics of object storage. [2]",
+      "markScheme":[
+        "1 mark for stating a valid characteristic (e.g. flat namespace / no folder hierarchy)",
+        "1 mark for a second valid characteristic (e.g. immutable / metadata-rich / accessed via URL / massively scalable)"
+      ],
+      "modelAnswer":"Object storage stores data as discrete objects in a flat namespace rather than a folder hierarchy. Each object is immutable — to change it the entire object must be re-uploaded — and includes rich metadata that allows tagging, search and lifecycle automation."
+    },
+    {
+      "id":"ta1-e4","topic":"TA1","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain why a small online business might choose a public cloud rather than building its own private cloud. [4]",
+      "markScheme":[
+        "1 mark for identifying a reason (e.g. low upfront cost / pay-as-you-go)",
+        "1 mark for development of cost reason (no hardware to buy)",
+        "1 mark for second reason (e.g. instant scalability / provider handles maintenance)",
+        "1 mark for development of scalability/maintenance reason"
+      ],
+      "modelAnswer":"A small online business is unlikely to have the capital required to buy and house its own servers, so a public cloud's pay-as-you-go pricing avoids large upfront expenditure. The provider also handles maintenance, hardware refresh and security patching, which lets a small team focus on the product rather than infrastructure. Finally, the elasticity of public cloud lets the business handle sudden traffic spikes — for example a viral product launch — without buying hardware that would sit idle the rest of the year."
+    },
+    {
+      "id":"ta1-e5","topic":"TA1","type":"extended","marks":10,"commandWord":"Discuss",
+      "question":"Discuss the advantages and disadvantages of using a hybrid cloud deployment for a UK retailer that processes both card payments and a public-facing e-commerce site. [10]",
+      "markScheme":[
+        "1 mark for defining hybrid cloud (private + public connected)",
+        "1 mark for security advantage (sensitive payment data in private cloud)",
+        "1 mark for compliance support (PCI DSS / UK GDPR satisfied)",
+        "1 mark for scalability advantage (public cloud handles seasonal e-commerce spikes)",
+        "1 mark for cost balance (only sensitive workloads incur private cost)",
+        "1 mark for disadvantage: complexity of integration",
+        "1 mark for skills/management overhead",
+        "1 mark for data transfer latency or egress fees between segments",
+        "1 mark for risk of mis-configuration creating data leakage",
+        "1 mark for balanced conclusion / judgement"
+      ],
+      "modelAnswer":"A hybrid cloud combines a private cloud, where sensitive systems sit, with a public cloud, which provides scalable on-demand capacity. For a UK retailer processing card payments, the chief advantage is that PCI DSS and UK GDPR compliance can be addressed by holding cardholder data and the payment processing application in the private segment, where the retailer fully controls security, while the public-facing storefront — which sees unpredictable spikes during sales — can scale on the public side. This means the retailer pays for elastic compute only when demand is high, rather than over-provisioning private infrastructure year-round. However, hybrid clouds are more complex to manage than either model alone: the network between private and public must be secure and performant, integration adds skills and tooling overhead, and data transfer between the two segments can introduce latency and egress costs. There is also a real risk that mis-configuration — such as an exposed S3 bucket or a leaky firewall rule — could leak sensitive data from the private side into the public side, undermining the very compliance benefits the architecture provides. On balance, hybrid is generally the right choice for this retailer because it combines compliance with scalability, but only if the team has the operational maturity to monitor and audit both segments continuously."
+    },
+    {
+      "id":"ta1-e6","topic":"TA1","type":"extended","marks":8,"commandWord":"Evaluate",
+      "question":"Evaluate the use of elastic (scalable) cloud storage for a video-streaming startup. [8]",
+      "markScheme":[
+        "1 mark for definition of elastic storage (auto-scales)",
+        "1 mark for advantage: handles traffic spikes",
+        "1 mark for advantage: pay-as-you-go pricing",
+        "1 mark for advantage: no 'disk full' errors",
+        "1 mark for disadvantage: bill shock from spikes",
+        "1 mark for disadvantage: 'digital hoarding' tendency",
+        "1 mark for disadvantage: warm-up latency / complex auto-scale rules",
+        "1 mark for justified judgement"
+      ],
+      "modelAnswer":"Elastic cloud storage automatically grows and shrinks with usage, removing the need to predict capacity. For a video-streaming startup, this is highly attractive: when a piece of content goes viral, storage and bandwidth can absorb the spike with no manual intervention, and the company pays only for what is used. There are no 'disk full' errors and no large upfront capital outlay on hardware. However, the same automation creates a real risk of bill shock — a sustained spike in viewing or in user-generated uploads can quickly produce a much larger invoice than budgeted. Teams also tend to become 'digital hoarders' because storing everything has no immediate marginal cost, which compounds long-term spend. There can be brief warm-up latency when scaling, and getting the auto-scale rules correct requires some technical maturity. On balance, elastic storage is appropriate for an early-stage streaming startup where unpredictable demand outweighs the predictability of fixed capacity, provided the team puts robust monitoring and budget alerts in place."
+    },
+
+    {
+      "id":"ta2-e1","topic":"TA2","type":"short","marks":2,"commandWord":"Define",
+      "question":"Define the term 'data' and the term 'information' as used in application software. [2]",
+      "markScheme":[
+        "1 mark for defining data (raw facts without context)",
+        "1 mark for defining information (data with context/meaning attached)"
+      ],
+      "modelAnswer":"Data is the raw, unprocessed facts captured by a system — for example the value 25. Information is data with context and meaning attached — for example '25 °C, current temperature in London'."
+    },
+    {
+      "id":"ta2-e2","topic":"TA2","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two appropriate data types for storing the following: a user's age, and whether the user has accepted the terms of service. [4]",
+      "markScheme":[
+        "1 mark for identifying integer for age",
+        "1 mark for justification of integer (whole numbers, exact precision)",
+        "1 mark for identifying boolean for ToS acceptance",
+        "1 mark for justification of boolean (only two states)"
+      ],
+      "modelAnswer":"Age should be stored as an integer because it is always a non-negative whole number; integers give exact precision and are memory-efficient. Acceptance of the terms of service should be stored as a boolean because there are only two states — accepted (true) or not (false) — and a boolean uses just one bit, allowing the value to be checked extremely quickly."
+    },
+    {
+      "id":"ta2-e3","topic":"TA2","type":"short","marks":3,"commandWord":"Identify",
+      "question":"Identify the three states of data and give a brief example of each. [3]",
+      "markScheme":[
+        "1 mark for data at rest + example (e.g. saved file on SSD)",
+        "1 mark for data in transit + example (e.g. email crossing the internet)",
+        "1 mark for data in use + example (e.g. active database query in RAM)"
+      ],
+      "modelAnswer":"Data at rest is data stored on a device when not being processed, for example a saved Word document on an SSD. Data in transit is data actively crossing a network, such as an email being delivered over the internet. Data in use is data currently loaded into volatile memory and being read or modified by the CPU, such as the rows being scanned by an active SQL SELECT query."
+    },
+    {
+      "id":"ta2-e4","topic":"TA2","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain why data 'in use' is often considered the most vulnerable of the three data states. [4]",
+      "markScheme":[
+        "1 mark for identifying that data must be unencrypted to be processed",
+        "1 mark for stating it resides in volatile memory (RAM/cache/registers)",
+        "1 mark for naming a relevant attack (memory scraping / cold boot / rootkits)",
+        "1 mark for explaining the consequence of that attack"
+      ],
+      "modelAnswer":"Data in use is the most vulnerable state because the CPU has to be able to read it, so it generally exists in volatile memory in plaintext rather than as ciphertext. This makes it directly exposed to attacks such as memory scraping, where malware reads RAM to harvest sensitive values like encryption keys or card numbers, and cold boot attacks, where physical access to a powered machine lets an attacker dump the contents of memory before they decay."
+    },
+    {
+      "id":"ta2-e5","topic":"TA2","type":"extended","marks":10,"commandWord":"Describe",
+      "question":"A messaging app uses a 3-layer architecture (presentation, application, data). Describe how a typical message moves through these layers, from the moment the user types it to the point a recipient sees it. [10]",
+      "markScheme":[
+        "1 mark for identifying the presentation layer as the input source",
+        "1 mark for describing input handling (keyboard event, validation)",
+        "1 mark for movement of data from presentation to application layer",
+        "1 mark for processing in the application layer (business logic, encryption, routing decision)",
+        "1 mark for application layer interacting with data layer to persist message",
+        "1 mark for storage description (database row / table)",
+        "1 mark for application layer triggering delivery (API/network packet to recipient)",
+        "1 mark for the recipient device's application layer fetching/receiving",
+        "1 mark for the recipient's presentation layer rendering the message",
+        "1 mark for an example of feedback loop (read receipt) or output state"
+      ],
+      "modelAnswer":"The user types a message in the presentation layer of the sender's device, where it appears in a text box. When the user taps Send, the input is validated client-side and passed up to the application layer, which performs business logic such as adding a timestamp, encrypting the payload, and deciding which recipient should receive it. The application layer issues a write to the data layer, persisting the message in a database — for example as a new row in a 'messages' table tagged with sender, recipient and timestamp. The application layer then dispatches the message across the network as an API call to the recipient's device. On the recipient side, the application layer receives the incoming packet, decrypts it, writes a local copy to its own data layer, and pushes a notification up to the presentation layer where the message is rendered in the chat thread. A read receipt then flows back through the same three layers in reverse, completing the feedback loop."
+    },
+    {
+      "id":"ta2-e6","topic":"TA2","type":"extended","marks":8,"commandWord":"Evaluate",
+      "question":"Evaluate the use of the 'black box' concept when designing or describing application software. [8]",
+      "markScheme":[
+        "1 mark for definition of black box (input → process → output)",
+        "1 mark for advantage: hides complexity",
+        "1 mark for advantage: allows non-technical stakeholders to reason about software",
+        "1 mark for advantage: useful for testing and integration",
+        "1 mark for disadvantage: hides important constraints / errors",
+        "1 mark for disadvantage: cannot diagnose internal bugs",
+        "1 mark for disadvantage: can mask security/ethical issues (e.g. ML models)",
+        "1 mark for justified evaluation"
+      ],
+      "modelAnswer":"The black box concept describes software purely in terms of inputs and outputs, ignoring the internal logic. Its main advantage is abstraction: it lets developers, designers and stakeholders reason about WHAT a system does without first understanding HOW it does it, which is invaluable for integration testing, building APIs and discussing features with non-technical users. It also encourages modular design, since each module can be replaced without changing the system as long as the contract is preserved. The disadvantages are equally clear, however. A black box hides the internal constraints — performance bottlenecks, hidden side effects, or biased machine learning models — which can mask serious problems until they cause real-world harm. It also makes diagnosis harder once a bug appears, because the engineer has to peel back the abstraction to find the root cause. Overall, black box thinking is a powerful tool when designing or communicating about software, but it must be paired with white-box techniques (reading the code, examining logs and metrics) before software is trusted in production, especially where decisions affect users' rights or finances."
+    },
+
+    {
+      "id":"ta3-e1","topic":"TA3","type":"short","marks":2,"commandWord":"State",
+      "question":"State two of the four most common HTTP methods used by REST APIs and what each is used for. [2]",
+      "markScheme":[
+        "1 mark for any one method correctly named with purpose (GET retrieve, POST create, PUT update, DELETE remove)",
+        "1 mark for a second method correctly named with purpose"
+      ],
+      "modelAnswer":"GET is used to retrieve a resource from the server. POST is used to send data and create a new resource."
+    },
+    {
+      "id":"ta3-e2","topic":"TA3","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain the role of DNS when a user types google.com into their browser. [4]",
+      "markScheme":[
+        "1 mark for stating DNS translates domain name to IP address",
+        "1 mark for browser/local cache check",
+        "1 mark for resolver/recursive resolver lookup",
+        "1 mark for authoritative server returns the IP, browser connects"
+      ],
+      "modelAnswer":"DNS (Domain Name System) translates the human-readable domain name google.com into the IP address of a Google server that the browser can actually connect to. The browser first checks its local cache; if there is no recent record, it queries a DNS resolver (usually provided by the ISP). The resolver in turn queries root and TLD name servers and finally the authoritative name server for google.com, which returns the current IP address. The browser then opens a TCP/HTTPS connection to that IP and the user sees the page load."
+    },
+    {
+      "id":"ta3-e3","topic":"TA3","type":"short","marks":4,"commandWord":"Compare",
+      "question":"Compare TCP and UDP, and give an appropriate use case for each. [4]",
+      "markScheme":[
+        "1 mark for stating TCP is reliable / ordered with acknowledgements",
+        "1 mark for stating UDP is connectionless / no guarantee of delivery",
+        "1 mark for an appropriate TCP use case (web, email, file download)",
+        "1 mark for an appropriate UDP use case (video calls, online games, streaming)"
+      ],
+      "modelAnswer":"TCP is a reliable, ordered transport protocol — it acknowledges every packet and retransmits anything lost, so all data arrives in sequence. UDP is connectionless and does not guarantee delivery or order, but is much faster because it skips those checks. TCP is appropriate for web browsing, email and file downloads where every byte must arrive correctly. UDP is appropriate for live video conferencing, online gaming and streaming, where speed matters more than the occasional dropped packet."
+    },
+    {
+      "id":"ta3-e4","topic":"TA3","type":"short","marks":3,"commandWord":"Describe",
+      "question":"Describe what is meant by an API endpoint and give an example. [3]",
+      "markScheme":[
+        "1 mark for definition (specific URL where API receives a request)",
+        "1 mark for mention of method/path",
+        "1 mark for valid example URL"
+      ],
+      "modelAnswer":"An API endpoint is a specific URL exposed by a server that handles a particular type of request — typically a method (GET/POST/PUT/DELETE) plus a path. For example, a weather service might expose the endpoint GET https://api.weather.com/v1/current?city=London, which returns the current weather conditions for London."
+    },
+    {
+      "id":"ta3-e5","topic":"TA3","type":"extended","marks":12,"commandWord":"Discuss",
+      "question":"Discuss the relative merits of REST, SOAP, GraphQL and webhooks as approaches to integrating two pieces of software. [12]",
+      "markScheme":[
+        "1 mark for brief definition of REST",
+        "1 mark for REST advantage (simple, stateless, JSON, widely supported)",
+        "1 mark for REST disadvantage (over-fetching, multiple round trips)",
+        "1 mark for definition of SOAP (XML, strict)",
+        "1 mark for SOAP advantage (rigorous standards, used in finance/enterprise)",
+        "1 mark for SOAP disadvantage (heavy, slower, harder to consume)",
+        "1 mark for definition of GraphQL (client specifies fields)",
+        "1 mark for GraphQL advantage (no over-fetching, fewer round trips)",
+        "1 mark for GraphQL disadvantage (complexity, harder to cache)",
+        "1 mark for definition of webhook (server pushes when event occurs)",
+        "1 mark for webhook advantage (real-time, no polling)",
+        "1 mark for justified judgement"
+      ],
+      "modelAnswer":"REST is the dominant style for general-purpose web APIs: it uses standard HTTP verbs and JSON, making it easy to consume from any language and lightweight enough to scale. Its weakness is over-fetching — clients often have to make multiple calls or receive more data than needed. SOAP is older and uses strict XML envelopes; it is rigid but well-defined, which is why banking, telecoms and government systems still rely on it where contracts and reliability matter more than developer experience, but its verbosity makes it slower and harder to consume from modern clients. GraphQL fixes REST's over-fetching by letting the client describe exactly which fields it wants in a single request — ideal for mobile apps with limited bandwidth and complex screens — but at the cost of additional server-side complexity and weaker out-of-the-box caching. Webhooks invert the model: instead of the client polling the server, the server posts an HTTP request to the client when an event occurs, which is the most efficient way to deliver near-real-time notifications such as Stripe payments or GitHub commits. In practice, most modern integrations combine these approaches: REST or GraphQL for synchronous reads/writes, webhooks for asynchronous events, and SOAP only when interfacing with legacy enterprise systems that mandate it."
+    },
+    {
+      "id":"ta3-e6","topic":"TA3","type":"extended","marks":8,"commandWord":"Explain",
+      "question":"Explain how data is broken into packets and routed across the internet from a sender to a receiver. [8]",
+      "markScheme":[
+        "1 mark for definition of a packet (data + header)",
+        "1 mark for header contents (source/destination IP, sequence number, error checking)",
+        "1 mark for breaking data into many packets",
+        "1 mark for routing — packets may take different paths",
+        "1 mark for routers using IP addresses to forward",
+        "1 mark for reassembly at destination using sequence numbers",
+        "1 mark for handling lost packets under TCP (retransmission)",
+        "1 mark for accurate end-to-end summary"
+      ],
+      "modelAnswer":"When an application sends a large piece of data, the operating system breaks it into many small packets, each consisting of a header — containing the source and destination IP addresses, a sequence number and an error-checking value — and a payload of actual data. Each packet is sent independently. Routers along the way read only the destination IP from the header and forward the packet along whichever path is currently fastest, so different packets in the same transfer may take different routes. At the receiving device the packets are reassembled into the original data using the sequence numbers, and any error-checking failures or missing packets are handled at the transport layer. Under TCP, lost packets are detected and retransmitted; under UDP they are simply discarded. This packet-switched approach is what makes the internet resilient: there is no fixed path, so a failure in one route does not break the whole flow."
+    },
+
+    {
+      "id":"ta4-e1","topic":"TA4","type":"short","marks":2,"commandWord":"State",
+      "question":"State two purposes of CCTV in a server room. [2]",
+      "markScheme":[
+        "1 mark for any valid purpose (deterrence)",
+        "1 mark for a second valid purpose (incident investigation, monitoring, anti-tailgating)"
+      ],
+      "modelAnswer":"CCTV deters intrusion because would-be attackers know they will be recorded. It also provides recorded footage for investigators to use as evidence after a security incident."
+    },
+    {
+      "id":"ta4-e2","topic":"TA4","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two reasons biometric authentication is sometimes preferred over passwords. [4]",
+      "markScheme":[
+        "1 mark for stating biometrics cannot easily be stolen/forgotten",
+        "1 mark for development (e.g. ties auth to the person, not a secret to remember)",
+        "1 mark for stating speed/convenience",
+        "1 mark for development (e.g. fast scan vs typing password each time)"
+      ],
+      "modelAnswer":"Biometrics tie authentication to a unique physical trait of the person, so they cannot be forgotten like a password or written on a sticky note. They are also fast and convenient — a fingerprint or face scan completes in under a second, which encourages users to lock their devices in scenarios where they would skip a long password."
+    },
+    {
+      "id":"ta4-e3","topic":"TA4","type":"short","marks":4,"commandWord":"Compare",
+      "question":"Compare hardware and software firewalls. [4]",
+      "markScheme":[
+        "1 mark for stating hardware firewall sits at network boundary",
+        "1 mark for advantage of hardware firewall (high throughput / DDoS protection)",
+        "1 mark for stating software firewall runs on each device",
+        "1 mark for advantage of software firewall (per-process, deep packet inspection on the host)"
+      ],
+      "modelAnswer":"A hardware firewall is a dedicated physical device sitting between an internal network and the internet, inspecting traffic for the entire site at high throughput and absorbing volumetric attacks like DDoS before they reach individual servers. A software firewall is a program running on the host itself, which can filter at process level using deep packet inspection — useful for protecting individual remote-worker laptops on untrusted Wi-Fi. Most enterprises use both layers in defence-in-depth."
+    },
+    {
+      "id":"ta4-e4","topic":"TA4","type":"short","marks":3,"commandWord":"Explain",
+      "question":"Explain how 2FA helps to defend against credential stuffing attacks. [3]",
+      "markScheme":[
+        "1 mark for explaining credential stuffing (reusing leaked passwords)",
+        "1 mark for second factor blocks login even with valid password",
+        "1 mark for example second factor (TOTP / push / hardware key)"
+      ],
+      "modelAnswer":"In credential stuffing, attackers take password lists leaked from other breached sites and try them against the target service in the hope users have reused passwords. With 2FA in place, even a correctly stuffed password is not enough — the attacker also needs the second factor, such as a 6-digit TOTP code or a push approval on the user's phone, which is bound to a device they do not control."
+    },
+    {
+      "id":"ta4-e5","topic":"TA4","type":"extended","marks":10,"commandWord":"Evaluate",
+      "question":"Evaluate the use of cryptography to protect data both at rest and in transit. [10]",
+      "markScheme":[
+        "1 mark for definition of cryptography (scrambling data so only key-holders can read)",
+        "1 mark for at-rest example (AES-256 disk encryption)",
+        "1 mark for at-rest benefit (stolen disk = unreadable)",
+        "1 mark for in-transit example (TLS / HTTPS)",
+        "1 mark for in-transit benefit (prevents MitM)",
+        "1 mark for hashing supporting integrity",
+        "1 mark for digital signatures supporting authenticity",
+        "1 mark for limitation: doesn't protect data in use",
+        "1 mark for key management challenge",
+        "1 mark for justified evaluation"
+      ],
+      "modelAnswer":"Cryptography is the science of transforming data so that only authorised parties can read or verify it. For data at rest, full-disk and database encryption using AES-256 means that a stolen laptop or backup tape yields only ciphertext to an attacker, dramatically reducing the impact of physical theft. For data in transit, TLS — used by HTTPS — creates an encrypted tunnel between client and server, preventing both eavesdropping and man-in-the-middle attacks on public Wi-Fi. Cryptography also supports integrity through hashing (any tampering with a downloaded file changes its hash) and authenticity through digital signatures (only the holder of a private key can produce a signature that the corresponding public key validates), which is how operating systems verify software updates have not been tampered with. The main limitation is that cryptography does not protect data in use: at the moment the CPU operates on it the data must usually be in plaintext, leaving it exposed to memory-scraping malware. Key management is also a major challenge — losing the key destroys access to the data, while leaking the key destroys confidentiality. Cryptography is therefore essential for modern systems but must be combined with other controls such as access management, hardware-based secure enclaves and secure key storage to provide complete protection."
+    },
+    {
+      "id":"ta4-e6","topic":"TA4","type":"extended","marks":8,"commandWord":"Discuss",
+      "question":"Discuss how a layered approach to security — combining physical and digital mitigations — can protect a business's application servers. [8]",
+      "markScheme":[
+        "1 mark for definition of defence-in-depth / layered security",
+        "1 mark for example physical layer (locks / RFID / CCTV / safe)",
+        "1 mark for example digital layer (firewall / anti-malware / encryption / access rights)",
+        "1 mark for explaining how layers compensate for each other",
+        "1 mark for example incident showing single layer failing",
+        "1 mark for limitation: complexity / cost",
+        "1 mark for limitation: weakest link still matters (humans)",
+        "1 mark for justified discussion"
+      ],
+      "modelAnswer":"A layered or defence-in-depth approach assumes that any single control will eventually fail, so mitigations are stacked in physical and digital layers. Physically, an attacker would have to defeat building locks, RFID-controlled doors and CCTV before reaching the rack containing the application servers, with the rack itself locked and master encryption keys held in a safe. Digitally, the same servers sit behind a hardware firewall enforcing port restrictions, run anti-malware monitoring memory and disk, encrypt data at rest with AES-256 and in transit with TLS, and apply role-based access rights so even a compromised account cannot move laterally. The advantage of layering is that no single failure compromises the whole system: a stolen swipe card is useless if the rack lock and 2FA on the server still work; a phished password is useless if the firewall blocks remote logins from unfamiliar countries. The disadvantage is the operational cost — every layer adds complexity, monitoring overhead and friction for legitimate users — and the truth that humans remain the weakest link, so social-engineering training is as important as the technical controls. Overall, layering is the correct approach for any modern business, but it must be balanced against usability and continuously reviewed as attackers evolve."
+    },
+
+    {
+      "id":"ta5-e1","topic":"TA5","type":"short","marks":3,"commandWord":"Identify",
+      "question":"Identify the three main types of test data and briefly state when each is used. [3]",
+      "markScheme":[
+        "1 mark for normal (typical valid input)",
+        "1 mark for extreme (boundary values)",
+        "1 mark for erroneous (invalid input to test handling)"
+      ],
+      "modelAnswer":"Normal test data uses typical valid inputs to verify the 'happy path'. Extreme test data uses values at the boundaries of the allowed range to test logic transitions. Erroneous test data uses invalid or malformed inputs to confirm the application handles them gracefully without crashing or misbehaving."
+    },
+    {
+      "id":"ta5-e2","topic":"TA5","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe the purpose of a test plan and two columns it would typically include. [4]",
+      "markScheme":[
+        "1 mark for purpose (formal record of testing strategy/scope)",
+        "1 mark for traceability/repeatability point",
+        "1 mark for naming a column (e.g. test number, type, description, data, expected, actual, remedial action, retest)",
+        "1 mark for naming a second column"
+      ],
+      "modelAnswer":"A test plan is a formal document describing the strategy, objectives and scope of testing for a project; it makes testing repeatable and provides traceability between requirements and tests. Two typical columns are 'Expected Result' — the benchmark that determines pass or fail — and 'Actual Result', which is filled in during execution to record what really happened, allowing the tester to identify defects."
+    },
+    {
+      "id":"ta5-e3","topic":"TA5","type":"short","marks":2,"commandWord":"State",
+      "question":"State the difference between repair and modify install. [2]",
+      "markScheme":[
+        "1 mark for repair (fixes corrupt/missing files of existing install)",
+        "1 mark for modify (adds or removes specific components/features)"
+      ],
+      "modelAnswer":"A repair install scans the existing installation against a master file list and replaces any missing or corrupt files, fixing glitches without touching user data. A modify install adds or removes specific optional components — for example installing additional language packs or removing an unused module — without affecting the rest of the application."
+    },
+    {
+      "id":"ta5-e4","topic":"TA5","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain why a school IT team might choose ghost imaging when setting up 200 new student laptops. [4]",
+      "markScheme":[
+        "1 mark for speed (faster than 200 manual installs)",
+        "1 mark for development (~15-30 min vs hours each)",
+        "1 mark for consistency (every machine identical)",
+        "1 mark for development of consistency (easier support, predictable behaviour)"
+      ],
+      "modelAnswer":"Ghost imaging lets the IT team configure a single reference laptop, capture an image of it, then clone that image to all 200 machines, taking 15–30 minutes each rather than several hours of manual setup per device. It also guarantees that every laptop is identical — same OS, drivers, software, and security policies — which makes ongoing support far easier because any reported problem is reproducible across the fleet."
+    },
+    {
+      "id":"ta5-e5","topic":"TA5","type":"extended","marks":10,"commandWord":"Discuss",
+      "question":"Discuss why testing during development (a 'shift-left' approach) is increasingly preferred over leaving all testing until the end of a project. [10]",
+      "markScheme":[
+        "1 mark for definition of shift-left (test early, throughout dev)",
+        "1 mark for cost saving (early bugs cheap to fix)",
+        "1 mark for development of cost saving",
+        "1 mark for clean architecture / refactoring confidence",
+        "1 mark for faster feedback loops",
+        "1 mark for reduced regression risk",
+        "1 mark for security implications (catches vulnerabilities early)",
+        "1 mark for limitation: requires upfront investment in tooling/test culture",
+        "1 mark for limitation: can slow daily dev for inexperienced teams",
+        "1 mark for justified discussion / conclusion"
+      ],
+      "modelAnswer":"Shift-left testing means making testing a continuous part of development rather than a final phase before release. The strongest argument for it is cost: defects caught while a developer is still working on the relevant code take minutes to fix, whereas the same bug found in production may cost ten or a hundred times more to investigate, patch and re-deploy. Continuous testing also supports cleaner architecture, because developers can refactor with confidence that any regressions will be caught immediately, and it gives the whole team faster feedback loops — a failing build at 11 a.m. is a much smaller problem than one discovered at user acceptance two months later. Security improves too, because static analysis and dependency scanning can catch SQL injection, XSS or vulnerable libraries long before the code is exposed to attackers. The main downsides are upfront: shift-left requires investment in tooling (CI/CD, test frameworks, mock environments), and a team unaccustomed to writing tests can find the daily pace appears slower at first as test coverage builds. There is also a risk of over-testing, where excessive low-value tests slow the pipeline. On balance, however, the long-term gains in quality, cost and morale make shift-left the right approach for almost every modern project, provided the team is given time to build the supporting infrastructure."
+    },
+    {
+      "id":"ta5-e6","topic":"TA5","type":"extended","marks":8,"commandWord":"Describe",
+      "question":"Describe the role of FOUR different policies in maintaining a healthy operational environment for application software. [8]",
+      "markScheme":[
+        "1 mark each for naming any 4 of: User Guide, AUP, Backups, Codes of Practice, Staying Safe Online, Use of Information",
+        "1 mark each for explaining the role of the named policy (4 marks)"
+      ],
+      "modelAnswer":"An Application User Guide reduces support load by giving users a self-service reference covering set-up, common tasks and troubleshooting; well-written guides flatten the learning curve and increase adoption. An Acceptable Use Policy defines how users may and may not use the software, providing a legal basis to suspend abusive accounts and protecting shared resources from being exhausted. A Backups policy specifies how, where and how often data is copied so the business can recover from ransomware, accidental deletion or hardware failure; without it, a single incident can destroy years of work. A Use of Information policy governs how the development team itself handles personal data — covering classification, retention and access controls — making sure UK GDPR obligations are met from the inside out, not just the outside in."
+    },
+
+    {
+      "id":"ta6-e1","topic":"TA6","type":"short","marks":2,"commandWord":"Identify",
+      "question":"Identify two main purposes of the Computer Misuse Act 1990. [2]",
+      "markScheme":[
+        "1 mark each for any two of: criminalise unauthorised access; prevent system impairment / damage; stop trade of hacking tools"
+      ],
+      "modelAnswer":"The Act criminalises unauthorised access to computer systems (hacking) and aims to prevent system impairment or damage caused by malware, DDoS attacks or destructive intrusions."
+    },
+    {
+      "id":"ta6-e2","topic":"TA6","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two actions a developer must take when building an application to comply with the Computer Misuse Act. [4]",
+      "markScheme":[
+        "1 mark for action 1 (e.g. robust authentication / RBAC / audit logging)",
+        "1 mark for development of action 1",
+        "1 mark for action 2",
+        "1 mark for development of action 2"
+      ],
+      "modelAnswer":"Developers must implement robust authentication and authorisation, including password hashing and role-based access control so that users can only access the data and functions necessary for their role. They must also keep audit logs of every access attempt and privileged action, providing evidence for forensic investigation if unauthorised access is suspected and creating a deterrent against insider abuse."
+    },
+    {
+      "id":"ta6-e3","topic":"TA6","type":"short","marks":4,"commandWord":"State",
+      "question":"State four of the seven UK GDPR / DPA 2018 principles. [4]",
+      "markScheme":[
+        "1 mark each for any 4 of: lawfulness/fairness/transparency, purpose limitation, data minimisation, accuracy, storage limitation, integrity & confidentiality, accountability"
+      ],
+      "modelAnswer":"Lawfulness, fairness and transparency; data minimisation; accuracy; and storage limitation."
+    },
+    {
+      "id":"ta6-e4","topic":"TA6","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain how PECR relates to UK GDPR and the DPA 2018. [4]",
+      "markScheme":[
+        "1 mark for UK GDPR sets general data principles",
+        "1 mark for PECR is the specific rulebook for electronic comms (cookies, marketing)",
+        "1 mark for PECR takes precedence in its scope",
+        "1 mark for DPA 2018 provides enforcement / national rules / ICO powers"
+      ],
+      "modelAnswer":"UK GDPR sets the general principles for processing personal data, while PECR provides the specific rules for electronic communications such as cookies, marketing emails and SMS. Where the two overlap, PECR takes precedence in its area to avoid double-regulation. The DPA 2018 then provides the national enforcement framework, including the powers used by the ICO to investigate and fine breaches of either UK GDPR or PECR."
+    },
+    {
+      "id":"ta6-e5","topic":"TA6","type":"extended","marks":12,"commandWord":"Evaluate",
+      "question":"Evaluate the impact of UK GDPR / DPA 2018 non-compliance on a UK SaaS company. [12]",
+      "markScheme":[
+        "1 mark for fines up to £17.5m or 4% global turnover",
+        "1 mark for tier 2 fines up to £8.7m / 2%",
+        "1 mark for development that fines can be existential for SMBs",
+        "1 mark for 'stop work' / processing ban order",
+        "1 mark for development of stop-work impact",
+        "1 mark for individual criminal liability (snooping, theft, cover-up)",
+        "1 mark for civil claims / class actions",
+        "1 mark for reputational damage / loss of customer trust",
+        "1 mark for impact on contracts (B2B clients require compliance)",
+        "1 mark for forced audits / interrogation powers (2026)",
+        "1 mark for limitation: not all breaches lead to maximum fine",
+        "1 mark for justified evaluation / conclusion"
+      ],
+      "modelAnswer":"For a UK SaaS company, non-compliance with UK GDPR and the DPA 2018 carries a wide spectrum of consequences. Financially, the ICO can issue fines of up to £17.5 million or 4% of global annual turnover for serious breaches such as ignoring data subject rights or insecure processing of sensitive data, with a lower tier of up to £8.7 million or 2% for record-keeping failures. For all but the largest companies these fines are existential. Beyond fines, the ICO has the power to issue a 'stop work' order banning the organisation from processing personal data — for a SaaS business that effectively pulls the plug on operations overnight because there is no way to send invoices, run customer dashboards or trigger product features. Individual employees can also acquire criminal records for snooping on data they should not access, stealing client lists when leaving, or covering up requests, which makes data hygiene a personal as well as corporate concern. Civil claims and class actions from affected users add a further direct cost, and reputational damage often outweighs the fine itself, because B2B customers increasingly require evidence of compliance through SOC2 or ISO 27001 audits before signing contracts. From 2026 the ICO has additional 'compelled interview' and audit powers, making investigations more disruptive even before any fine is levied. It is fair to note that in practice the maximum fine is rare and the ICO often negotiates remediation plans for first offences, but the realistic risk profile is severe. On balance, UK GDPR/DPA non-compliance is one of the largest single business risks faced by a UK SaaS company today, and investing in privacy-by-design, encryption, access control and trained staff is far cheaper than dealing with a breach."
+    },
+    {
+      "id":"ta6-e6","topic":"TA6","type":"extended","marks":8,"commandWord":"Discuss",
+      "question":"Discuss the role of the Information Commissioner's Office (ICO) in regulating UK information rights. [8]",
+      "markScheme":[
+        "1 mark for stating ICO is independent UK regulator",
+        "1 mark for naming acts overseen (DPA, UK GDPR, PECR, FOIA)",
+        "1 mark for enforcement role (fines, audits, warnings)",
+        "1 mark for guidance role (frameworks, codes such as Children's Code)",
+        "1 mark for FOIA appeals (Decision Notices)",
+        "1 mark for PECR work (cookies, spam)",
+        "1 mark for register / fee role",
+        "1 mark for justified discussion / balanced conclusion"
+      ],
+      "modelAnswer":"The Information Commissioner's Office is the UK's independent regulator for information rights, overseeing the Data Protection Act 2018, the UK GDPR, PECR 2003 and the Freedom of Information Act 2000. Its enforcement role gives it the power to investigate breaches, issue warnings, conduct audits, and levy fines up to £17.5 million or 4% of global turnover under UK GDPR, providing the credible deterrent that makes the principles enforceable. Alongside enforcement it plays a guidance role, publishing frameworks, codes and toolkits — for example the Children's Code, which sets specific protections for online services accessed by under-18s — to help organisations comply rather than just be punished. Under FOIA, individuals who feel a public body has wrongly refused an information request can appeal to the ICO, and the ICO issues Decision Notices that the High Court can ultimately enforce as contempt of court. Under PECR, the ICO regulates cookies, nuisance marketing calls and spam texts. Finally, by maintaining the Data Protection Fee register the ICO funds its own regulatory work in a transparent way. The ICO is therefore both a guardrail and a coach — punishing serious misconduct but also actively helping organisations avoid it — which is the right balance for a fast-moving digital economy where most data controllers genuinely want to do the right thing but need clear, accessible guidance."
+    },
+
+    {
+      "id":"ta1-e7","topic":"TA1","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain two factors that should influence the choice of cloud storage type for a particular workload. [4]",
+      "markScheme":[
+        "1 mark for identifying factor 1 (e.g. type of data — structured vs unstructured / human vs app)",
+        "1 mark for development of factor 1 (matching to file/object/block)",
+        "1 mark for identifying factor 2 (e.g. access frequency / who needs to access / edit-in-place needed)",
+        "1 mark for development of factor 2"
+      ],
+      "modelAnswer":"The first factor is the kind of data being stored: human-edited documents typically suit file storage (folder hierarchy, NFS/SMB, edit-in-place), while millions of write-once user uploads suit object storage (URL access, infinite scale). A second factor is access frequency and pattern: hot data accessed all day favours block or file storage for low latency, whereas cold archival data favours an object archival tier where retrieval is slower but cost per gigabyte is far lower. Matching the data and access pattern to the right type minimises both performance issues and cost."
+    },
+    {
+      "id":"ta1-e8","topic":"TA1","type":"extended","marks":8,"commandWord":"Describe",
+      "question":"Describe the four cloud deployment models and give a real-world example of each. [8]",
+      "markScheme":[
+        "2 marks for Private cloud — definition + example (banks, defence)",
+        "2 marks for Public cloud — definition + example (AWS, Azure, GCP for general business)",
+        "2 marks for Hybrid cloud — definition + example (retailer with sensitive + public workloads)",
+        "2 marks for Community cloud — definition + example (NHS, .gov, university group)"
+      ],
+      "modelAnswer":"Private cloud is dedicated to a single organisation, giving full control and security at the cost of capacity flexibility — for example a bank running its core banking platform on its own private cloud to satisfy regulatory requirements. Public cloud is multi-tenant, provider-managed and pay-as-you-go, offering instant scalability and low upfront cost — used by most SaaS startups on AWS, Azure or Google Cloud. Hybrid cloud combines a private and public segment connected as one system, putting sensitive workloads on the private side and elastic public-facing workloads on the public side — for example a UK retailer holding cardholder data privately while running their seasonal e-commerce site publicly. Community cloud is shared by a defined group of organisations with similar needs and pooled costs — for example NHS Trusts using a healthcare-specific community cloud, or UK government departments sharing GovCloud-style infrastructure."
+    },
+
+    {
+      "id":"ta2-e7","topic":"TA2","type":"short","marks":3,"commandWord":"Describe",
+      "question":"Describe how lossy and lossless compression differ, with one example of each. [3]",
+      "markScheme":[
+        "1 mark for definition of lossy (permanently discards data)",
+        "1 mark for definition of lossless (no data discarded; fully reversible)",
+        "1 mark for an example of each (e.g. JPEG/MP3 vs PNG/FLAC/ZIP)"
+      ],
+      "modelAnswer":"Lossy compression permanently discards some data the human eye or ear is less sensitive to in order to make files smaller — for example JPEG photos and MP3 audio. Lossless compression reduces size without losing any data, so the original is fully recoverable — for example PNG images, FLAC audio and ZIP archives. Lossy is preferred where smaller size matters more than perfect fidelity; lossless is required where every bit must be preserved (medical imaging, source code archives)."
+    },
+    {
+      "id":"ta2-e8","topic":"TA2","type":"extended","marks":10,"commandWord":"Discuss",
+      "question":"Discuss the protections appropriate for each of the three states of data, with reference to specific risks. [10]",
+      "markScheme":[
+        "1 mark for naming the three states",
+        "1 mark for at-rest risk (theft of disk, unauthorised DB access, bit rot)",
+        "1 mark for at-rest protection (AES-256, physical security, RAID/checksums)",
+        "1 mark for in-transit risk (interception, MitM, eavesdropping)",
+        "1 mark for in-transit protection (TLS, VPN, HTTPS)",
+        "1 mark for in-use risk (memory scraping, cold boot, screen capture)",
+        "1 mark for in-use protection (IAM, process isolation, TEEs, confidential computing)",
+        "1 mark for layered/defence-in-depth point",
+        "1 mark for example incident or contextualisation",
+        "1 mark for justified discussion"
+      ],
+      "modelAnswer":"Data exists in three states — at rest, in transit, and in use — each with distinct risks and appropriate controls. Data at rest sits on storage media and faces threats including physical theft of disks, unauthorised access to databases, and gradual corruption ('bit rot'); the standard mitigation is full-disk or column-level encryption with AES-256 along with strong physical security and redundancy through RAID. Data in transit moves between systems on a network and faces eavesdropping, packet sniffing and man-in-the-middle attacks, especially on untrusted Wi-Fi; the appropriate protections are TLS (which is the basis of HTTPS), VPNs for end-to-end protection, and IPsec for site-to-site links. Data in use is held in volatile memory while the CPU operates on it and is generally unencrypted at that moment, which makes it the most vulnerable state — risks include memory-scraping malware harvesting card numbers from RAM, cold boot attacks on a powered-on laptop, and unauthorised screen capture. Defences here include strong identity and access management to limit who runs processes, OS-level process isolation, and modern hardware-based Trusted Execution Environments (e.g. Intel SGX, ARM TrustZone) that shield data even from the host operating system. No single control is enough on its own; a layered, defence-in-depth approach matched to the state — encryption at rest, TLS in transit, and confidential computing in use — provides the most resilient protection."
+    },
+
+    {
+      "id":"ta3-e7","topic":"TA3","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain the difference between an IP address and a MAC address. [4]",
+      "markScheme":[
+        "1 mark for IP address being software-assigned, used to route across networks",
+        "1 mark for IP can change (e.g. DHCP, mobile networks)",
+        "1 mark for MAC being hardware-burned into a NIC",
+        "1 mark for MAC identifying a specific physical device on the LAN"
+      ],
+      "modelAnswer":"An IP address is a logical, software-assigned address used by routers to deliver packets across networks; it can change each time a device connects to a new network. A MAC address is a hardware identifier burned into the network interface card and uniquely identifies one physical device on the local network — switches use MAC addresses to forward Ethernet frames to the correct port. In short, the IP address says 'where' (which network/host) and the MAC address says 'who' (which physical device on that network)."
+    },
+    {
+      "id":"ta3-e8","topic":"TA3","type":"extended","marks":12,"commandWord":"Discuss",
+      "question":"Discuss the role of HTTP, TLS, TCP and IP in delivering a single web page from a server to a browser. [12]",
+      "markScheme":[
+        "1 mark for HTTP being the application protocol carrying the request/response",
+        "1 mark for HTTP example (GET /index.html)",
+        "1 mark for TLS providing encryption and authentication",
+        "1 mark for TLS handshake / certificate explanation",
+        "1 mark for TCP providing reliable, ordered transport",
+        "1 mark for TCP three-way handshake / acknowledgements / retransmission",
+        "1 mark for IP providing addressing and routing",
+        "1 mark for IP packets travelling through routers",
+        "1 mark for layered model description (each protocol nests inside the next)",
+        "1 mark for DNS resolving the domain to an IP first (bonus context)",
+        "1 mark for end-to-end summary (request → response → render)",
+        "1 mark for justified discussion / well-structured answer"
+      ],
+      "modelAnswer":"Delivering a web page involves several protocols cooperating in layers. The browser begins with a DNS lookup to resolve the domain name to an IP address. It then opens a TCP connection to that IP using the three-way handshake, providing reliable ordered transport — every packet is acknowledged, missing packets are retransmitted, and the data appears at the receiver in sequence. On top of TCP the browser performs a TLS handshake: the server presents a certificate proving its identity, both sides agree on a shared symmetric key, and an encrypted tunnel is established protecting against eavesdropping and tampering. Inside that tunnel the browser sends an HTTP request — for example 'GET / HTTP/1.1 Host: example.com' — and the server returns an HTTP response containing the HTML. Each layer wraps the layer above: HTTP messages travel inside TLS records, which travel inside TCP segments, which travel inside IP packets routed across the internet by routers using only the destination IP from the header. The browser parses the HTML, makes further GET requests for stylesheets, scripts and images, and finally renders the page. Each protocol has a single responsibility — HTTP for application semantics, TLS for security, TCP for reliable transport and IP for routing — and together they provide the rich, secure web we use every day."
+    },
+
+    {
+      "id":"ta4-e7","topic":"TA4","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe how the principle of least privilege (PoLP) is applied in a banking application. [4]",
+      "markScheme":[
+        "1 mark for definition of PoLP (minimum access necessary)",
+        "1 mark for example of role-based access (clerk vs manager vs admin)",
+        "1 mark for example of read-only vs read-write split",
+        "1 mark for benefit (limits blast radius of compromised account)"
+      ],
+      "modelAnswer":"The principle of least privilege gives each user only the access required to do their job and nothing more. In a banking application, a counter clerk might have read access to customer details and the ability to process small transactions, but no permission to approve large transfers or change account flags; a branch manager has approval rights but cannot modify the underlying schema; only a small number of administrators have access to the production database, and even then through audited just-in-time elevation. This dramatically reduces the blast radius if any one account is compromised — a phished clerk's credentials cannot be used to drain corporate accounts."
+    },
+    {
+      "id":"ta4-e8","topic":"TA4","type":"extended","marks":10,"commandWord":"Discuss",
+      "question":"Discuss the relative roles of physical and digital security mitigations in protecting an organisation from data breaches. [10]",
+      "markScheme":[
+        "1 mark for definition of physical mitigations (locks, CCTV, RFID, biometrics, safes)",
+        "1 mark for definition of digital mitigations (firewalls, encryption, anti-malware, IAM, 2FA)",
+        "1 mark for argument that digital is useless without physical (theft of server)",
+        "1 mark for argument that physical is useless without digital (insider with credentials)",
+        "1 mark for example of physical attack (evil maid, stolen laptop)",
+        "1 mark for example of digital attack (phishing, ransomware)",
+        "1 mark for cost/usability trade-off",
+        "1 mark for layered defence-in-depth",
+        "1 mark for human-factor / training point",
+        "1 mark for justified evaluation / conclusion"
+      ],
+      "modelAnswer":"Physical and digital mitigations protect against different but overlapping threats, and an organisation needs both. Physical controls — locks, CCTV, RFID-controlled doors, biometric entry and rack-level safes — defend against attackers who can be in the building, including theft of laptops, 'evil maid' attacks on unattended machines and tailgating into server rooms. Digital controls — firewalls, encryption at rest and in transit, anti-malware, identity and access management, 2FA — defend against remote attackers and insiders, including phishing, ransomware and credential stuffing. Each is necessary but neither is sufficient: the best digital security is undermined by a stolen unencrypted laptop, while the best physical security is undermined by an insider who can already log in remotely with leaked credentials. The realistic answer is layered defence-in-depth: a combination chosen to cover the realistic threat model without making the system unusable, because every additional control adds cost and friction. Crucially, both layers depend on the human factor — staff who recognise phishing, follow the clean-desk policy, and report tailgating — so security awareness training is as important as the technical controls themselves. On balance, modern data breaches almost always exploit the boundary between physical and digital, so investing in both layers is essential."
+    },
+
+    {
+      "id":"ta5-e7","topic":"TA5","type":"short","marks":4,"commandWord":"Explain",
+      "question":"Explain why migration testing is important when moving an application from on-premise servers to a cloud provider. [4]",
+      "markScheme":[
+        "1 mark for migration testing checks data integrity",
+        "1 mark for migration testing checks system compatibility",
+        "1 mark for example risk if not done (data loss / broken paths / dropped relationships)",
+        "1 mark for impact (downtime / corrupted records / regulatory issues)"
+      ],
+      "modelAnswer":"Migration testing verifies that an application and its data behave correctly in the new environment after a move. When an organisation moves from on-premise to cloud, the underlying file paths, security groups, database engine versions and network latencies all change. Without rigorous migration testing, schemas can fail to map cleanly, third-party libraries may behave differently, and references such as file paths can break — leading to data loss, corrupted records or unplanned downtime. Migration testing catches these issues in a staging environment before users are affected, and checks both data integrity (every record arrives intact) and system compatibility (every dependency still works)."
+    },
+    {
+      "id":"ta5-e8","topic":"TA5","type":"extended","marks":10,"commandWord":"Evaluate",
+      "question":"Evaluate the use of unattended (silent) installation for a corporate IT department managing 1,000 endpoints. [10]",
+      "markScheme":[
+        "1 mark for definition of unattended install (no user interaction)",
+        "1 mark for advantage: time saving at scale",
+        "1 mark for advantage: consistency / removes human error",
+        "1 mark for advantage: out-of-hours scheduling",
+        "1 mark for advantage: works with mass imaging / CI/CD",
+        "1 mark for disadvantage: cannot personalise per machine",
+        "1 mark for disadvantage: setup complexity (scripts, MSI args, MDT/SCCM)",
+        "1 mark for disadvantage: needs robust testing or all 1000 break together",
+        "1 mark for risk: silent failures hard to detect without monitoring",
+        "1 mark for justified evaluation / conclusion"
+      ],
+      "modelAnswer":"Unattended installation runs from start to finish without prompts, allowing IT to deploy software to thousands of endpoints with zero user interaction. For a corporate IT team managing 1,000 endpoints the advantages are substantial: significant time savings (the team isn't physically clicking through wizards), consistent results because every machine receives identical configuration removing human error, the ability to schedule deployments out-of-hours when users are away, and easy integration with mass-imaging tools and CI/CD pipelines for ephemeral test environments. The trade-offs are equally important. The initial setup is complex, requiring carefully tested response files, MSI transforms or PowerShell scripts, and any fault in the script is immediately multiplied across the entire fleet — a single bad parameter could break all 1,000 machines simultaneously. There is no opportunity for per-machine personalisation during the install itself, so any divergence has to be applied through later configuration management. Finally, silent installs hide problems unless robust telemetry and reporting are in place — a job that 'finished' may have actually failed on hundreds of devices. On balance, unattended installation is the correct approach for fleets at this scale provided the team invests in thorough pre-deployment testing, configuration management tooling, and post-deployment monitoring; without those, the speed advantage becomes a risk multiplier."
+    },
+
+    {
+      "id":"ta6-e7","topic":"TA6","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two consequences of an organisation failing to comply with the Freedom of Information Act 2000. [4]",
+      "markScheme":[
+        "1 mark for Decision Notice / formal order from ICO",
+        "1 mark for development (must release info within set timeframe)",
+        "1 mark for contempt of court / unlimited fines",
+        "1 mark for development (reputational damage / individual prosecution)"
+      ],
+      "modelAnswer":"If a public body refuses to disclose information and the ICO disagrees, the ICO will issue a Decision Notice — a legally binding order requiring release of the information within a set timeframe (typically 35 days). If the public body still refuses after losing any appeal, the Information Commissioner can certify the failure to the High Court, where it is treated as contempt of court — leading to unlimited fines for the authority and potential imprisonment for the individuals responsible, alongside significant reputational damage."
+    },
+    {
+      "id":"ta6-e8","topic":"TA6","type":"extended","marks":10,"commandWord":"Explain",
+      "question":"Explain how a UK SaaS application can implement 'privacy by design' to satisfy UK GDPR / DPA 2018. [10]",
+      "markScheme":[
+        "1 mark for definition of privacy by design (privacy baked into architecture from start)",
+        "1 mark for data minimisation in code (only collect what is needed)",
+        "1 mark for default privacy-protective settings (e.g. opt-in, not opt-out)",
+        "1 mark for technical encryption at rest + in transit",
+        "1 mark for access control (RBAC / least privilege)",
+        "1 mark for retention/automatic deletion (TTL jobs)",
+        "1 mark for honour Subject Access Requests (export endpoint)",
+        "1 mark for honour right to erasure (delete pipelines)",
+        "1 mark for breach detection + 72-hour notification",
+        "1 mark for justified well-structured answer"
+      ],
+      "modelAnswer":"Privacy by design means building UK GDPR principles into the architecture of an application from the start, rather than adding privacy as an afterthought. Concretely, a UK SaaS company should practise data minimisation in code — only requesting the fields strictly needed for each feature, with form validation and database schemas that refuse to store more — and ship privacy-protective defaults, so optional analytics or sharing are opt-in rather than opt-out. Personal data should be encrypted at rest using AES-256 and in transit using TLS, with role-based access control and the principle of least privilege ensuring only the engineers and support staff who genuinely need access can see PII, all of which is logged for audit. Retention should be enforced automatically: scheduled background jobs purge data when its retention period expires, satisfying storage limitation. The application should expose first-class endpoints for the data subject's rights — a Subject Access Request export within one month, a 'delete my account' pipeline that genuinely removes or anonymises records, and a rectification flow so users can update inaccuracies themselves. Finally, the team should monitor continuously for breaches and have a documented runbook to notify the ICO within 72 hours where required. Implementing these practices makes UK GDPR/DPA compliance an outcome of the architecture rather than a separate compliance project, reduces breach risk, and demonstrably satisfies the accountability principle."
+    },
+
+    {
+      "id":"ta1-e9","topic":"TA1","type":"short","marks":2,"commandWord":"State",
+      "question":"State two advantages of using a hybrid mobile platform over a native one. [2]",
+      "markScheme":[
+        "1 mark for any one valid advantage (one codebase / cheaper development / faster time-to-market)",
+        "1 mark for a second valid advantage"
+      ],
+      "modelAnswer":"A hybrid platform requires only one codebase that targets both iOS and Android, reducing development cost. It also provides a faster time-to-market because the team avoids maintaining two separate native apps."
+    },
+    {
+      "id":"ta1-e10","topic":"TA1","type":"short","marks":4,"commandWord":"Identify",
+      "question":"Identify four key device considerations when designing application software. [4]",
+      "markScheme":[
+        "1 mark each for any four of: screen size/resolution, input method, processing power/RAM, battery life, connectivity, accessibility"
+      ],
+      "modelAnswer":"Screen size and resolution; input method (touch vs keyboard/mouse); processing power and RAM; and battery life."
+    },
+
+    {
+      "id":"ta2-e9","topic":"TA2","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two appropriate uses of hexadecimal in modern application software. [4]",
+      "markScheme":[
+        "1 mark for use 1 (e.g. colour codes #RRGGBB)",
+        "1 mark for development of use 1",
+        "1 mark for use 2 (e.g. memory addresses, MAC addresses)",
+        "1 mark for development of use 2"
+      ],
+      "modelAnswer":"Hexadecimal is used in CSS colour codes such as #FF5733, where each pair of hex digits encodes one of the red, green and blue channels — far more compact than writing out 24 binary digits. It is also used to express memory addresses and MAC addresses (e.g. 00:1A:2B:3C:4D:5E), because hex maps cleanly to binary while staying human-readable, making debugging and address comparison much easier."
+    },
+    {
+      "id":"ta2-e10","topic":"TA2","type":"short","marks":3,"commandWord":"Explain",
+      "question":"Explain how the 'black box' concept helps when integrating two pieces of software. [3]",
+      "markScheme":[
+        "1 mark for definition of black box (input-process-output, internals hidden)",
+        "1 mark for benefit (each side only needs to agree on input/output contract)",
+        "1 mark for example (e.g. consuming a third-party API without reading its source)"
+      ],
+      "modelAnswer":"The black box concept treats each module purely as a contract of inputs and outputs, hiding the internal logic. When integrating two pieces of software, each side only needs to agree on what is sent and what is returned, not on how the other works internally — this is exactly how a developer can call a payment API like Stripe without knowing the bank-side implementation, just by sending the documented request and reading the documented response."
+    },
+
+    {
+      "id":"ta3-e9","topic":"TA3","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two reasons HTTP status codes are useful in API development. [4]",
+      "markScheme":[
+        "1 mark for reason 1 (e.g. consistent error handling)",
+        "1 mark for development of reason 1",
+        "1 mark for reason 2 (e.g. quick diagnosis / industry standard)",
+        "1 mark for development of reason 2"
+      ],
+      "modelAnswer":"HTTP status codes provide a consistent, language-neutral way for an API to signal the outcome of every request, so clients can branch on the code (e.g. retry on 5xx, prompt re-login on 401) without parsing free-text error messages. They also make debugging much faster — seeing 404 in the network tab immediately points the developer at a missing endpoint, while 401 highlights an authentication failure rather than a logic bug."
+    },
+    {
+      "id":"ta3-e10","topic":"TA3","type":"extended","marks":8,"commandWord":"Discuss",
+      "question":"Discuss the importance of DNS to the modern internet, including what would happen if it failed. [8]",
+      "markScheme":[
+        "1 mark for definition of DNS (translates domain names to IPs)",
+        "1 mark for explanation of resolution process (cache → resolver → root → TLD → authoritative)",
+        "1 mark for human-readability benefit",
+        "1 mark for redundancy / load balancing role",
+        "1 mark for failure impact: humans cannot reach sites by name",
+        "1 mark for example failure scenario (e.g. major DNS outage like Dyn 2016)",
+        "1 mark for mitigations (multiple resolvers, anycast, caching)",
+        "1 mark for justified discussion / conclusion"
+      ],
+      "modelAnswer":"DNS is the system that translates the human-readable domain names users type — google.com, bbc.co.uk — into the IP addresses that routers actually use to find servers. Without it, the internet would be navigable only by IP, which is impractical for users and brittle for operators. The resolution process passes through caches, recursive resolvers, root servers, top-level domain servers and authoritative name servers, which together also enable load balancing (multiple IPs returned per name) and rapid failover (records can be re-pointed in seconds). If DNS fails — as during the 2016 Dyn outage that took out Twitter, GitHub and Netflix for several hours — services remain technically online but unreachable, because every browser, app and API call resolves names rather than dialling IPs directly. Modern systems mitigate the risk with multiple geographically-distributed resolvers, anycast routing, aggressive caching and using more than one DNS provider, but DNS remains a single conceptual point of failure for the entire web. In short, DNS is the silent backbone of the internet — invisible when it works, catastrophic when it does not — which is why robust DNS architecture is a major operational concern for any serious online service."
+    },
+
+    {
+      "id":"ta4-e9","topic":"TA4","type":"short","marks":3,"commandWord":"Explain",
+      "question":"Explain why hashing rather than encryption is used to store user passwords. [3]",
+      "markScheme":[
+        "1 mark for hashing being one-way / irreversible",
+        "1 mark for benefit if database is breached (raw passwords cannot be recovered)",
+        "1 mark for verification on login (rehash submitted password and compare)"
+      ],
+      "modelAnswer":"Hashing is a one-way mathematical transformation that, unlike encryption, cannot be reversed even with the right key. This means that if the password database is stolen, the attacker only sees useless hash strings rather than the actual passwords, dramatically reducing the impact of the breach. On login, the system simply hashes the password the user just submitted and compares it to the stored hash; the original password is never stored at all."
+    },
+    {
+      "id":"ta4-e10","topic":"TA4","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two appropriate uses of swipe cards in a corporate office. [4]",
+      "markScheme":[
+        "1 mark for use 1 (physical access control)",
+        "1 mark for development of use 1 (audit trail of who entered when)",
+        "1 mark for use 2 (workstation MFA / mantraps / time-and-attendance)",
+        "1 mark for development of use 2"
+      ],
+      "modelAnswer":"Swipe cards are commonly used as the first line of physical access control: each member of staff has their own card and must swipe to enter restricted areas, which produces an audit trail recording who entered which door and at what time. They are also used as a 'something you have' second factor at workstations — combining the card with a PIN — and to drive mantrap doors that allow only one person per swipe to defeat tailgating attempts."
+    },
+
+    {
+      "id":"ta5-e9","topic":"TA5","type":"short","marks":3,"commandWord":"Identify",
+      "question":"Identify three columns typically found in a test plan, with a brief description of each. [3]",
+      "markScheme":[
+        "1 mark each for any 3 of: Test number, Test type (Normal/Extreme/Erroneous), Test description, Test data, Expected result, Actual result, Remedial action, Retest result"
+      ],
+      "modelAnswer":"Test description — a short statement of what the test checks. Test data — the specific input values used. Expected result — the outcome the code should produce if it is correct."
+    },
+    {
+      "id":"ta5-e10","topic":"TA5","type":"short","marks":4,"commandWord":"Compare",
+      "question":"Compare a clean install with an upgrade install. [4]",
+      "markScheme":[
+        "1 mark for clean install: wipes existing data/settings",
+        "1 mark for clean install context (best for malware / persistent issues)",
+        "1 mark for upgrade install: keeps data and settings intact",
+        "1 mark for upgrade install context (faster, less risk of data loss)"
+      ],
+      "modelAnswer":"A clean install wipes the existing data and configuration before installing a fresh copy of the software, eliminating malware remnants and accumulated configuration drift; it is the right choice after a malware infection or for resolving persistent instability. An upgrade install in contrast preserves user files, settings and other applications while replacing the software with a newer version, which is faster and lower-risk for routine version bumps but cannot guarantee removal of corruption already present."
+    },
+
+    {
+      "id":"ta6-e9","topic":"TA6","type":"short","marks":4,"commandWord":"Describe",
+      "question":"Describe two specific actions a developer must take to comply with PECR when adding analytics to a website. [4]",
+      "markScheme":[
+        "1 mark for action 1 (identify cookie purpose / classify essential vs non-essential)",
+        "1 mark for development of action 1",
+        "1 mark for action 2 (consent banner OR check 2026 exemptions for first-party analytics)",
+        "1 mark for development of action 2 (record consent, allow withdrawal)"
+      ],
+      "modelAnswer":"The developer must first audit the analytics integration to determine whether the cookies it sets are 'essential' or non-essential. From the 2026 PECR reforms, first-party analytics used solely for statistical purposes no longer require a consent pop-up, but a clear opt-out mechanism must still be provided (for example a link in the privacy notice). For any non-essential or third-party tracking — such as a Meta Pixel or Google Ads remarketing tag — the developer must obtain valid consent before the script is loaded, record that consent against the user, and provide an easy way to withdraw it later, because PECR makes the website operator legally responsible for instigated trackers."
+    },
+    {
+      "id":"ta6-e10","topic":"TA6","type":"extended","marks":10,"commandWord":"Evaluate",
+      "question":"Evaluate the role of the ICO in supporting both individuals and organisations under UK information rights law. [10]",
+      "markScheme":[
+        "1 mark for ICO as independent UK regulator",
+        "1 mark for naming acts overseen (DPA, UK GDPR, PECR, FOIA)",
+        "1 mark for individual support: handles complaints / decision notices",
+        "1 mark for individual support: enforces data subject rights",
+        "1 mark for individual support: Children's Code",
+        "1 mark for organisation support: guidance / frameworks",
+        "1 mark for organisation support: codes of practice",
+        "1 mark for enforcement: fines and audits as deterrent",
+        "1 mark for limitation (e.g. resource constraints, criticism of slow action)",
+        "1 mark for justified evaluation / conclusion"
+      ],
+      "modelAnswer":"The Information Commissioner's Office is the UK's independent regulator for information rights, overseeing the DPA 2018, UK GDPR, PECR and FOIA. It supports individuals in several ways: people whose data has been mishandled can lodge complaints which the ICO investigates; the office issues Decision Notices on contested FOIA requests; and the Children's Code mandates extra protections for online services likely to be accessed by under-18s, recognising that children cannot meaningfully consent. For organisations, the ICO provides extensive guidance, codes of practice and toolkits that translate the legal text into practical implementation steps, helping smaller businesses comply without expensive legal counsel. The enforcement arm — fines up to £17.5m or 4% of global turnover, plus the new 2026 power to compel staff interviews — provides the credible deterrent that turns the principles into real-world behaviour. Critics rightly point out that the ICO is sometimes slow to act on complaints and faces significant resource constraints relative to the digital economy it regulates, with very large multinationals occasionally appearing harder to bring to heel than smaller offenders. On balance, however, the ICO performs a genuinely dual role — guardrail and coach — and the UK's information rights regime functions far better with it than without, particularly given the alternative of pure judicial enforcement would be slower, less accessible and less informed."
+    }
+  ]
+}
