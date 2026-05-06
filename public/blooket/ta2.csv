@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,Which data format uses base-16 (digits 0–9 and A–F)?,Binary,Denary,Hexadecimal,ASCII,30,3
+2,What is the maximum number of characters supported by 7-bit ASCII?,64,128,256,65536,30,2
+3,Which compression type permanently discards some data to reduce file size?,Lossless,Lossy,Symmetric,Hashing,30,2
+4,Which data type stores ONLY two possible values?,Integer,Real,Boolean,Character,30,3
+5,Why might a real (float) calculation produce 0.30000000000000004 instead of 0.3?,The compiler is broken,"Floating-point uses binary scientific notation, which cannot represent 0.1 exactly",Real types have a fixed range,Real types ignore decimal points,30,2
+6,What is the typical first index of a string in most modern languages?,0,1,Depends on length,-1,30,1
+7,Which of the following best describes 'data'?,"Cleaned, structured information ready for decisions",Raw facts without context or meaning,Knowledge applied wisely,An algorithm output,30,2
+8,What is the correct order of the DIKW pyramid?,Information → Data → Wisdom → Knowledge,Data → Information → Knowledge → Wisdom,Knowledge → Wisdom → Data → Information,Wisdom → Knowledge → Information → Data,30,2
+9,"In the 3-layer model, which layer handles algorithms and business logic?",Presentation Layer,Application Layer,Data Layer,Hardware Layer,30,2
+10,Which is NOT one of the six input data types?,Number,Text,Movement,Algorithm,30,4
+11,What is the 'black box' concept in application software?,A way to hide the source code,Viewing an app purely by its inputs and outputs without knowing the internals,A piece of hardware,The data layer of an app,30,2
+12,Spotify's recommendation engine that adjusts based on song likes is an example of what?,Static processing,A feedback loop,One-way data flow,Hardware acceleration,30,2
+13,Data sitting on a hard drive that is not being processed or transmitted is in which state?,Data in transit,Data in use,Data at rest,Data deleted,30,3
+14,Which encryption standard is most commonly used to protect data at rest?,MD5,AES-256,ROT13,Caesar Cipher,30,2
+15,A man-in-the-middle attack threatens which data state most directly?,Data at rest,Data in transit,Data in use,Cached data,30,2
+16,Which data state is generally considered the MOST vulnerable?,Data at rest,Data in transit,Data in use,All states equally vulnerable,30,3
+17,Which technology shields data even from the host operating system itself?,Anti-virus,Firewall,Trusted Execution Environment (TEE),RAID,30,3
+18,Which path is used when application data exits to another machine over a network?,GUI,API / Network packets,Hardware drivers,Display buffer,30,2
+19,Which encoding extends ASCII to support all world languages and is the most common on the web?,UTF-8,ASCII-7,ISO-8859-1,Base64,30,1
+20,A live database query running an active SELECT statement is in which data state?,Data at rest,Data in transit,Data in use,All three simultaneously,30,3
+21,What is the result of converting decimal 255 to hexadecimal?,FF,100,255,AA,30,1
+22,Which file format uses LOSSLESS compression?,JPEG,MP3,PNG,MPG,30,3
+23,Why does Unicode exist when ASCII already maps characters to numbers?,Unicode is faster,"Unicode supports all world languages, not just English",Unicode is smaller,Unicode is more secure,30,2
+24,What is the role of immutability in a string data type?,The string can be edited in place efficiently,Once created the string cannot be modified — operations create a new string,Strings cannot store numbers,Strings cannot have spaces,30,2
+25,Which is NOT one of the four data conversion stages?,Data Collection,Processing,Contextualisation,Encryption,30,4
+26,Which output type best matches haptic feedback?,Number,Text,Movement,Static image,30,3
+27,"In a hospital app, what is the LIKELIEST risk to data in transit?",A USB drive being lost,Network eavesdropping or man-in-the-middle attacks,Bit rot on a disk,Password being typed wrongly,30,2
+28,What does 'process isolation' protect data in use against?,Power loss,One process reading another's memory,Disk theft,DDoS,30,2
+29,Which combination is the strongest example of contextualised information?,The number 25,'25' on a sticky note,'Current temperature in London: 25°C',"[25, 30, 35]",30,3
+30,Which is the BEST example of the 'wisdom' tier of the DIKW pyramid?,Logging the temperature,Calculating the average temperature,Knowing temperature affects sales,Choosing to stock more cold drinks based on next week's heatwave forecast,30,4

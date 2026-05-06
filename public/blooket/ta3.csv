@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,What does API stand for?,Application Process Interface,Application Programming Interface,Automatic Protocol Interaction,Advanced Process Information,30,2
+2,Which HTTP method is used to retrieve data from a server?,POST,DELETE,GET,PUT,30,3
+3,Which is the most common data format for modern REST APIs?,XML,CSV,JSON,Plain text,30,3
+4,What does the HTTP status code 404 mean?,Server error,Unauthorised,Not Found,Successfully created,30,3
+5,Which type of API allows the server to push data to the client when an event occurs?,REST,SOAP,Webhook,GraphQL,30,3
+6,Which API style allows the client to specify exactly which fields it wants — avoiding over-fetching?,REST,SOAP,GraphQL,Webhook,30,3
+7,Which is the main purpose of API rate limiting?,Make APIs faster,Prevent abuse and protect server capacity,Encrypt data,Compress JSON responses,30,2
+8,Which protocol creates an encrypted tunnel for HTTPS?,FTP,TLS,UDP,DNS,30,2
+9,"Which protocol is used to download emails from a server, often deleting them from the server in the process?",SMTP,IMAP,POP3,HTTP,30,3
+10,Which protocol is best for live video conferencing?,TCP,UDP,FTP,SSH,30,2
+11,Which is the main difference between TCP and UDP?,TCP is faster than UDP,TCP guarantees delivery; UDP does not,UDP encrypts data; TCP does not,TCP is for emails only,30,2
+12,DNS translates human-readable domain names into what?,MAC addresses,IP addresses,HTTP requests,Hash values,30,2
+13,Roughly how many addresses does IPv4 support?,~4 billion,~4 thousand,~340 undecillion,~16 million,30,1
+14,What identifies a specific physical device on a local network?,IP address,MAC address,DNS record,TCP port,30,2
+15,Which device connects different networks together using IP addresses?,Switch,Router,Hub,Repeater,30,2
+16,What does each network packet contain?,Just the data,A header (with addresses and packet number) and a payload,Only the destination IP,An entire file,30,2
+17,Which is the standard wireless networking family?,IEEE 802.3,IEEE 802.11,IEEE 1394,RFC 791,30,2
+18,"In the TCP/IP model, which layer does Ethernet operate at?",Application,Transport,Internet,Network Access (Link),30,4
+19,What does HTTPS provide that HTTP does not?,Faster transmission,Encryption + authentication via TLS,Lossless compression,Multi-region routing,30,2
+20,What is a typical use of the SSH protocol?,Browsing websites,Sending emails,Encrypted remote access to a server's command line,Streaming video,30,3
+21,What does the HTTP status code 201 mean?,OK,Created,Accepted,Forbidden,30,2
+22,What does the HTTP status code 401 indicate?,Server crashed,Authentication required,Resource not found,Bad request,30,2
+23,Which authentication mechanism is commonly used by 'Login with Google'?,Basic auth,API keys,OAuth tokens,Anonymous access,30,3
+24,What is the role of an API key?,To encrypt the request,To identify the calling application and let the API track usage,To store user passwords,To proxy requests,30,2
+25,Which is NOT a key concept of REST APIs?,Stateless,Standard HTTP methods,JSON or XML responses,Persistent connections that store session data on the server,30,4
+26,What is an IPv6 address typically written in?,Decimal dotted-quads,Hexadecimal groups separated by colons,Binary,Latin letters only,30,2
+27,Which device assigns local IP addresses on a typical home network?,Switch,Router (via DHCP),Hub,Modem,30,2
+28,Which Wi-Fi security standard is most modern and most secure?,WEP,WPA,WPA2,WPA3,30,4
+29,What protocol does Ethernet use to manage simultaneous transmissions on a shared medium?,DHCP,CSMA/CD,ICMP,OAuth,30,2
+30,Which is the protocol for transferring files between systems?,DNS,FTP,SMTP,SSH,30,2

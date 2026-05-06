@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,Which platform type is BEST suited to software requiring intensive processing power that runs entirely offline?,Web,Desktop,Mobile,Hybrid,30,2
+2,Which of the following is the main disadvantage of a web platform?,High development cost,Dependent on internet connection,Cannot use HTML/CSS,No cross-device support,30,2
+3,A developer wants to build one codebase that runs on both iOS and Android. Which platform type should they choose?,Native mobile,Desktop,Hybrid,Web only,30,3
+4,Which device hardware is typically only available on a mobile platform?,Keyboard,GPS,Hard disk,HDMI,30,2
+5,Which factor would NOT typically be considered when choosing a platform?,Target audience and devices,Offline working requirement,Need for hardware access (camera/GPS),The colour of the developer's logo,30,4
+6,Why is battery life a key device consideration for app developers?,It affects how much code can be written,Mobile and wearable apps must be power-efficient or users will uninstall them,Battery life determines screen resolution,It changes which programming language is used,30,2
+7,Which storage type uses spinning magnetic platters?,SSD,HDD,SD card,NAS,30,2
+8,What is the main advantage of an SSD over an HDD?,Lower cost per GB,Higher capacity,Faster read/write speeds with no moving parts,Larger physical size,30,3
+9,Which storage solution provides high-speed block-level access on a dedicated network for enterprise use?,NAS,SAN,SD card,Optical,30,2
+10,Which cloud deployment model is dedicated to a single organisation only?,Public cloud,Private cloud,Hybrid cloud,Community cloud,30,2
+11,Which is a disadvantage of public cloud?,Cannot scale on demand,Provider-managed,Potential security concerns due to shared infrastructure,High upfront capital cost,30,3
+12,The NHS using a cloud designed specifically for UK healthcare bodies is an example of which deployment model?,Public,Private,Hybrid,Community,30,4
+13,A retailer wants sensitive customer data on their own infrastructure but their public-facing website on a scalable platform. Which deployment model fits?,Public,Private,Hybrid,Community,30,3
+14,Which cloud storage type stores data as objects with custom metadata in a flat namespace?,File storage,Block storage,Object storage,DBaaS,30,3
+15,You need to install an operating system on cloud storage. Which type must you use?,File,Object,Block,Elastic,30,3
+16,Which protocol is commonly used to share file storage with Linux clients?,SMB,HTTPS,NFS,FTP,30,3
+17,What is a key disadvantage of object storage?,Limited capacity,Cannot edit files in place — must re-upload entire object,No metadata support,Cannot be accessed via URL,30,2
+18,Which is a notable risk of elastic/scalable storage?,Disk full errors,'Bill shock' from unexpected usage spikes,Cannot grow beyond a fixed limit,Requires manual capacity planning,30,2
+19,Which cloud feature is characteristic of DBaaS (Database as a Service)?,You manage all hardware,Automated backups and push-button scaling,Data must be stored in object format,Requires you to write the database engine,30,2
+20,You need to store millions of user-uploaded photos accessed via URL with infinite scalability. Which storage type is the best fit?,Block,File,Object,DBaaS,30,3
+21,Which characteristic best describes hybrid platform applications such as React Native apps?,They run only in a web browser,They share one codebase that compiles to multiple native platforms,They cannot access device hardware,They require a desktop installation,30,2
+22,Which input method is MOST relevant for a tablet app design?,Keyboard and mouse,Touch screen with on-screen keyboard,Punched card,Joystick only,30,2
+23,Which device factor is MOST important for an IoT sensor running on a coin-cell battery?,Screen resolution,Power efficiency,Number of cores,File system size,30,2
+24,Which storage type is BEST for a write-once compliance archive that must be cheap and held for 7 years?,Block,File,Object (with archive tier),DBaaS,30,3
+25,Which optical media is now largely outdated for general data storage?,SSD,CD/DVD,SD card,NAS,30,2
+26,What is one key disadvantage of a private cloud for a small business?,Cannot run Linux,Expensive — scaling means buying more hardware,No data ownership,Cannot connect to the internet,30,2
+27,Which is a typical consequence of NOT considering offline use when designing a mobile app?,The app uses less storage,Users on tubes/planes/poor signal cannot use the app at all,The app becomes faster,The app becomes more secure,30,2
+28,Which storage characteristic does file storage have that object storage does NOT?,Massively scalable,Hierarchical folder structure with edit-in-place,Custom metadata,Pay-per-GB pricing,30,2
+29,Why might a games company prefer block storage for its game servers?,Block storage is cheap and slow,Block storage offers the lowest latency and supports demanding read/write,Block storage is publicly accessible by URL,Block storage automatically replicates worldwide,30,2
+30,Which factor most affects a smartwatch app's design constraints compared to a phone app?,Larger storage,Far smaller screen and limited input,Always plugged in,Unlimited battery,30,2

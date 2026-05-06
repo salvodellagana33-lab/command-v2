@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,Which is a PHYSICAL security mitigation?,Firewall,CCTV,Encryption,Access rights,30,2
+2,Which authentication factor is 'something you are'?,Password,Smart card,Biometric (e.g. fingerprint),PIN,30,3
+3,What is the main purpose of an RFID access pass?,To encrypt data,To provide contactless physical entry and audit trails,To replace the keyboard,To run anti-malware scans,30,2
+4,What attack does CCTV best help prevent at a building entrance?,SQL injection,Tailgating (unauthorised follow-through),Phishing,DDoS,30,2
+5,What is the 'principle of least privilege'?,Give every user admin access,Give each user only the access they need to do their job,Always use guest accounts,Disable all permissions,30,2
+6,Which type of malware detection looks for KNOWN patterns in files?,Heuristic analysis,Behaviour-based,Signature-based,Machine learning,30,3
+7,What is fileless malware?,Malware delivered by email,"Malware that runs entirely in RAM, leaving no file on disk",Encrypted malware,Software piracy,30,2
+8,Which scenario is back-up most critical for?,Faster CPUs,Ransomware recovery without paying the ransom,More users on the system,Shorter passwords,30,2
+9,What are the three pillars of cryptography?,"Speed, cost, accuracy","Confidentiality, Integrity, Authenticity","Symmetric, asymmetric, hashing","Public, private, shared",30,2
+10,Which encryption uses the SAME key to lock and unlock?,Asymmetric,Symmetric,Hashing,RSA,30,2
+11,"In asymmetric encryption, which key is used to encrypt a message to someone?",Their public key,Their private key,Your public key,Your private key,30,1
+12,Why are passwords usually stored as hashes rather than plaintext?,Hashes save space,Hashing is one-way; if the database is stolen attackers cannot reverse the hash to get the password,Hashing makes login faster,It is required by HTTPS,30,2
+13,Which protocol provides encryption in transit on the modern web?,FTP,SMTP,TLS,ROT13,30,3
+14,A hardware firewall is BEST suited to:,Protecting a single laptop on public Wi-Fi,Protecting an entire office network or data centre,Encrypting personal files,Storing passwords,30,2
+15,What is 'deep packet inspection'?,Looking at the destination IP only,"Examining the data payload, not just the headers",A type of database query,A backup strategy,30,2
+16,2FA combines how many DIFFERENT factors?,One,Two,Three,Four,30,2
+17,How does 2FA help against credential stuffing?,Faster login,"Even if a leaked password is reused on another site, the second factor blocks the login",Encrypts the database,Hides the URL,30,2
+18,What is the role of a 'safe' in physical security mitigations?,Storing developer laptops,"Holding the most sensitive secrets — encryption keys, master credentials",Backing up databases,Authenticating users biometrically,30,2
+19,What is segregation of duties (the 'two-key rule')?,Each department has its own login,No single person can complete a sensitive process alone — it requires multiple approvers,Splitting code across files,Encrypting data with two keys,30,2
+20,A 6-digit code that changes every 30 seconds is an example of:,A signature,A TOTP (Time-based One-Time Password),A hash,A digital certificate,30,2
+21,Which physical control is BEST suited to preventing tailgating into a secure room?,CCTV alone,A mantrap (two-door swipe-controlled vestibule),Anti-malware,Hashing,30,2
+22,Which is a disadvantage of biometric authentication?,You can forget your fingerprint,Privacy concerns about storing biometric data,Biometrics never work,Biometrics are unhackable,30,2
+23,What is the main purpose of audit logging in access rights systems?,Make logins faster,Provide a forensic record of who did what and when,Encrypt user data,Free up disk space,30,2
+24,Which malware-detection technique flags suspicious BEHAVIOUR rather than known signatures?,Signature-based,Heuristic / behaviour-based,Hashing,DNS lookup,30,2
+25,Which is the best off-site backup strategy?,Backup to the same disk,Backup to a separate physical site or cloud,No backup,Print everything,30,2
+26,Why is symmetric encryption typically faster than asymmetric?,It uses larger keys,It uses simpler mathematical operations on a single shared key,It does not actually encrypt data,Asymmetric is faster,30,2
+27,Why is HTTPS important on a public coffee-shop Wi-Fi network?,It blocks all malware,It encrypts traffic so attackers on the same Wi-Fi cannot read sensitive data,It speeds up the connection,It removes all ads,30,2
+28,What is a 'rootkit'?,A backup tool,Malware that hides at OS or boot level to evade detection,An encryption library,A type of firewall,30,2
+29,Which factor combination is MOST common for everyday 2FA in banking apps?,Two passwords,Password + phone-based code or push notification,Two fingerprints,Two security questions,30,2
+30,How can RFID tags inside a server rack help against 'evil maid' attacks?,They scan visitors at the door,Sensors detect unauthorised opening of the rack and can trigger alerts or auto-lock keys,They generate one-time passwords,They speed up backups,30,2

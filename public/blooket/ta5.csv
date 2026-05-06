@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,What is the main purpose of testing application software?,Add features,Risk management — catch errors before they reach users,Reduce file size,Make it run faster,30,2
+2,What is the difference between verification and validation?,They are the same,Verification: does the code meet the spec? Validation: does it solve the user's problem?,Verification is manual; validation is automatic,Validation comes first,30,2
+3,Which test data type uses values at the absolute MIN or MAX of an allowed range?,Normal,Extreme,Erroneous,Random,30,2
+4,Why is erroneous test data used?,To prove the app crashes,"To prove the app handles invalid input gracefully (errors, not crashes) and resists attacks",Because users enter random keys,It tests the network only,30,2
+5,Which testing type checks that NEW code has not broken EXISTING features?,Unit,Integration,Regression,Fuzz,30,3
+6,Fuzz testing is best described as:,Testing the visual design,Feeding massive amounts of random/invalid data to find crashes,Manual usability checks,Testing audio quality,30,2
+7,Which testing focuses on whether the app can move between environments without data loss?,Load testing,Migration testing,Beta testing,Security testing,30,2
+8,Usability testing is typically conducted:,After release,"Late, with real customers","Early, while the design is still flexible",Only by developers,30,3
+9,Beta testing differs from usability testing because:,It uses no real users,"It happens at the end, with real users on their own devices, just before launch",It only tests load,It is performed by accountants,30,2
+10,Which install type creates a 'master image' to clone onto many machines?,Clean install,Ghost / image deployment,Repair install,Mobile install,30,2
+11,What does Sysprep do during ghost imaging?,Adds new files,"Strips unique identifiers (computer name, SIDs) so clones aren't 'twins'",Compresses the image,Encrypts the disk,30,2
+12,An UPGRADE install differs from a CLEAN install because:,Upgrade keeps your files and settings; clean wipes everything,Upgrade is slower,Clean install does not require a backup,Upgrade only works for games,30,1
+13,You add a language pack to a desktop app via a checkbox wizard. This is a:,Repair install,Modify install,Clean install,Cloud install,30,2
+14,Which install method is BEST for pushing a critical security patch to 500 office laptops overnight?,Manual USB install,Remote / network install,Cloud download,Ghost imaging only,30,2
+15,Unattended installation differs from remote install because:,Unattended uses a USB only,Unattended runs without prompts/clicks; remote describes how it gets there,They are the same,Unattended works only on Macs,30,2
+16,A mobile app downloaded from the App Store is automatically constrained from accessing other apps' data. This is called:,Encryption,Sandboxing,Hashing,Compression,30,2
+17,"Which policy explains how end-users should use a piece of software, defining prohibited activities?",Backup policy,Acceptable Use Policy (AUP),Code of Practice,User Guide,30,2
+18,Which is NOT typically content of an Application User Guide?,Getting started instructions,Troubleshooting and FAQ,Admin and security settings,Source code listings,30,4
+19,In which order is a backup typically RESTORED?,Code → infrastructure → data,Infrastructure → code → data,Data → code → infrastructure,Random — order doesn't matter,30,2
+20,Which policy covers 'function creep' — using collected data beyond original consent?,AUP,Use of Information,Backups,Codes of Practice,30,2
+21,What is the difference between retesting and regression testing?,They are the same,Retesting checks that a fix works; regression testing checks the fix did not break other features,Regression testing is manual; retesting is automatic,Retesting is performed by users only,30,2
+22,Which testing technique is BEST for predicting how the system behaves under massive simultaneous user load?,Unit testing,Load / stress testing,Beta testing,Static analysis,30,2
+23,"During fuzz testing, what would a buffer overflow indicate?",The app is correctly handling all input,A memory boundary was crossed — a serious security vulnerability,The user typed too quickly,The network failed,30,2
+24,Which install method is MOST appropriate for a developer pushing dozens of microservice updates per day?,Manual disc install,CI/CD unattended automated install,Optical media,Walk to each server,30,2
+25,Which platform install requires going through Apple App Store policies?,Desktop install,iOS mobile install,Linux install,Windows install,30,2
+26,What does a 'Definition of Done' (DoD) usually require?,Just compiles,"Code merged, tests passing, documentation updated, peer review approved",Deployment to production only,Verbal team agreement,30,2
+27,Which is NOT typical content of a Code of Practice?,Coding standards,Security by design,Marketing budget,Testing and QA expectations,30,3
+28,Which describes the 'staying safe online' / OpSec policy for a development team?,Marketing on social media,"Identity & access security, secure environment management, safe social conduct",Selling user data,Disabling all logging,30,2
+29,Which scenario most justifies a CLEAN install of an OS?,A minor cosmetic glitch,Repeated severe instability or after malware infection,Installing one new font,Adjusting timezone,30,2
+30,What is a sensible reason to test backup RESTORATION regularly?,Backups always work,Untested backups are not real backups — restoration may fail when you need it most,To increase storage cost,Backups age like wine,30,2

@@ -5,7 +5,7 @@
   "description": "Free open revision tool for OCR Cambridge Technical Level 3 IT — Unit F161 (Developing Application Software).",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/prebake-revision.mjs",
+    "prebuild": "node scripts/prebake-revision.mjs && node scripts/generate-blooket-csv.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

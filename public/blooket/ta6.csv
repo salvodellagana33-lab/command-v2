@@ -1,0 +1,31 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,Which UK Act criminalises unauthorised access to a computer system?,Data Protection Act 2018,Computer Misuse Act 1990,Freedom of Information Act 2000,PECR 2003,30,2
+2,Which is a main purpose of the Computer Misuse Act?,Force companies to provide refunds,Stop the trade of hacking tools,Govern direct marketing,Enable freedom of speech online,30,2
+3,What is the maximum prison sentence under the Computer Misuse Act for serious offences?,1 year,3 years,10 years,Up to life for terrorism-related impairment,30,4
+4,Approximately what is the maximum UK GDPR fine for a serious data breach?,"£100,000",£1 million,£17.5 million or 4% of global turnover (whichever is higher),Unlimited,30,3
+5,Which is NOT one of the seven UK GDPR / DPA principles?,"Lawfulness, fairness, transparency",Data minimisation,Profitability,Accuracy,30,3
+6,Which UK GDPR principle requires you to delete data that is no longer needed?,Accuracy,Data minimisation,Storage limitation,Transparency,30,3
+7,Within how long must a UK GDPR data breach be reported to the ICO?,24 hours,72 hours,1 week,1 month,30,2
+8,Which UK GDPR right allows an individual to request a copy of all personal data held about them?,Right to erasure,Right to portability,Right of access (Subject Access Request),Right to rectification,30,3
+9,"Which UK law forces public bodies (NHS, police, councils) to disclose information on request?",Computer Misuse Act,Data Protection Act,Freedom of Information Act,PECR,30,3
+10,What is 'applicant blindness' under FOIA?,Public bodies cannot see who is asking,Authorities must treat every request equally regardless of who is asking or why,Only journalists may make requests,Anonymous requests are banned,30,2
+11,What is the typical response deadline for a FOIA request?,48 hours,20 working days,1 calendar month,1 year,30,2
+12,"Which UK regulation specifically governs cookies, spam emails and marketing texts?",DPA 2018,UK GDPR,PECR 2003,FOIA 2000,30,3
+13,"In a soft opt-in under PECR, an existing customer:",Must always re-consent in writing,Can be marketed to about similar products without fresh consent if given a clear opt-out,Can never be contacted,Must pay for marketing emails,30,2
+14,Which best describes the relationship between PECR and UK GDPR?,PECR replaces UK GDPR,PECR provides specific rules for electronic communications and takes precedence to avoid double-regulation,UK GDPR overrides PECR completely,They have no relationship,30,2
+15,What does ICO stand for?,Internet Crime Office,Information Commissioner's Office,International Cybersecurity Organisation,Investment Compliance Office,30,2
+16,Which acts/regulations does the ICO oversee?,"DPA, UK GDPR, PECR and FOIA",Only DPA,Only UK GDPR,CMA and FOIA only,30,1
+17,Which is NOT a main role of the ICO?,Issuing fines,Providing guidance,Maintaining the Data Protection Fee register,Sentencing convicts to prison,30,4
+18,Which compliance step satisfies the UK GDPR principle of 'accuracy'?,Encrypting all data,Letting users view and correct their personal information,Deleting data after 30 days,Sharing data with third parties,30,2
+19,Failure to comply with a FOIA Decision Notice can result in:,A maximum £500 fine only,Contempt of court — unlimited fines and possible imprisonment,No legal consequences,Loss of internet access only,30,2
+20,Which UK GDPR principle requires you to keep records and demonstrate compliance?,Accuracy,Lawfulness,Accountability,Storage limitation,30,3
+21,Which is an 'unauthorised access' offence under the CMA?,Logging into your own account,Using a colleague's password to peek at HR records without permission,Reading a public web page,Sharing a meme,30,2
+22,Which CMA-related action targets the supply side of cybercrime?,Stopping stalking,Criminalising the trade or distribution of hacking tools,Banning encryption,Banning anti-virus software,30,2
+23,Which DPA / UK GDPR principle is most directly violated by collecting full date of birth when only year is needed?,Accuracy,Data minimisation,Storage limitation,Lawfulness,30,2
+24,Which UK GDPR concept allows individuals to request deletion of their data?,Right of access,Right to erasure ('right to be forgotten'),Right to portability,Right to rectification,30,2
+25,Which act covers public bodies disclosing information to the public?,DPA,UK GDPR,FOIA,CMA,30,3
+26,What is a 'public interest test' under FOIA?,Testing a public website,"A judgement that information must be released even if exempt, where benefit outweighs harm",An exam,An audit,30,2
+27,Which is a key 2026 PECR change in the UK?,Cookies are banned,"Some 'low-risk' cookies (e.g. first-party analytics, dark mode) no longer need consent banners",All emails must be unencrypted,Companies must publicise customer addresses,30,2
+28,"What is the key compliance step a developer must take for a third-party tracking pixel (e.g. Meta, Google) under PECR?",Ignore it — it's their responsibility,Obtain valid user consent before loading the pixel; the developer is responsible,Use only HTTP,Use only JavaScript,30,2
+29,What is the typical level of fine the ICO levies for serious PECR breaches under recent rules?,Maximum £100,"Maximum £500,000 (historical)",Up to £17.5m or 4% global turnover (aligned with UK GDPR from 2026),No fines exist,30,3
+30,What does the ICO's Children's Code aim to protect?,School networks,Children's privacy when using online services,Children's exam grades,Toys,30,2

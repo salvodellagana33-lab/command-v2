@@ -1,0 +1,181 @@
+Question #,Question,Answer 1,Answer 2,Answer 3,Answer 4,Time Limit (sec),Correct Answer(s)
+1,Which platform type is BEST suited to software requiring intensive processing power that runs entirely offline?,Web,Desktop,Mobile,Hybrid,30,2
+2,Which of the following is the main disadvantage of a web platform?,High development cost,Dependent on internet connection,Cannot use HTML/CSS,No cross-device support,30,2
+3,A developer wants to build one codebase that runs on both iOS and Android. Which platform type should they choose?,Native mobile,Desktop,Hybrid,Web only,30,3
+4,Which device hardware is typically only available on a mobile platform?,Keyboard,GPS,Hard disk,HDMI,30,2
+5,Which factor would NOT typically be considered when choosing a platform?,Target audience and devices,Offline working requirement,Need for hardware access (camera/GPS),The colour of the developer's logo,30,4
+6,Why is battery life a key device consideration for app developers?,It affects how much code can be written,Mobile and wearable apps must be power-efficient or users will uninstall them,Battery life determines screen resolution,It changes which programming language is used,30,2
+7,Which storage type uses spinning magnetic platters?,SSD,HDD,SD card,NAS,30,2
+8,What is the main advantage of an SSD over an HDD?,Lower cost per GB,Higher capacity,Faster read/write speeds with no moving parts,Larger physical size,30,3
+9,Which storage solution provides high-speed block-level access on a dedicated network for enterprise use?,NAS,SAN,SD card,Optical,30,2
+10,Which cloud deployment model is dedicated to a single organisation only?,Public cloud,Private cloud,Hybrid cloud,Community cloud,30,2
+11,Which is a disadvantage of public cloud?,Cannot scale on demand,Provider-managed,Potential security concerns due to shared infrastructure,High upfront capital cost,30,3
+12,The NHS using a cloud designed specifically for UK healthcare bodies is an example of which deployment model?,Public,Private,Hybrid,Community,30,4
+13,A retailer wants sensitive customer data on their own infrastructure but their public-facing website on a scalable platform. Which deployment model fits?,Public,Private,Hybrid,Community,30,3
+14,Which cloud storage type stores data as objects with custom metadata in a flat namespace?,File storage,Block storage,Object storage,DBaaS,30,3
+15,You need to install an operating system on cloud storage. Which type must you use?,File,Object,Block,Elastic,30,3
+16,Which protocol is commonly used to share file storage with Linux clients?,SMB,HTTPS,NFS,FTP,30,3
+17,What is a key disadvantage of object storage?,Limited capacity,Cannot edit files in place — must re-upload entire object,No metadata support,Cannot be accessed via URL,30,2
+18,Which is a notable risk of elastic/scalable storage?,Disk full errors,'Bill shock' from unexpected usage spikes,Cannot grow beyond a fixed limit,Requires manual capacity planning,30,2
+19,Which cloud feature is characteristic of DBaaS (Database as a Service)?,You manage all hardware,Automated backups and push-button scaling,Data must be stored in object format,Requires you to write the database engine,30,2
+20,You need to store millions of user-uploaded photos accessed via URL with infinite scalability. Which storage type is the best fit?,Block,File,Object,DBaaS,30,3
+21,Which data format uses base-16 (digits 0–9 and A–F)?,Binary,Denary,Hexadecimal,ASCII,30,3
+22,What is the maximum number of characters supported by 7-bit ASCII?,64,128,256,65536,30,2
+23,Which compression type permanently discards some data to reduce file size?,Lossless,Lossy,Symmetric,Hashing,30,2
+24,Which data type stores ONLY two possible values?,Integer,Real,Boolean,Character,30,3
+25,Why might a real (float) calculation produce 0.30000000000000004 instead of 0.3?,The compiler is broken,"Floating-point uses binary scientific notation, which cannot represent 0.1 exactly",Real types have a fixed range,Real types ignore decimal points,30,2
+26,What is the typical first index of a string in most modern languages?,0,1,Depends on length,-1,30,1
+27,Which of the following best describes 'data'?,"Cleaned, structured information ready for decisions",Raw facts without context or meaning,Knowledge applied wisely,An algorithm output,30,2
+28,What is the correct order of the DIKW pyramid?,Information → Data → Wisdom → Knowledge,Data → Information → Knowledge → Wisdom,Knowledge → Wisdom → Data → Information,Wisdom → Knowledge → Information → Data,30,2
+29,"In the 3-layer model, which layer handles algorithms and business logic?",Presentation Layer,Application Layer,Data Layer,Hardware Layer,30,2
+30,Which is NOT one of the six input data types?,Number,Text,Movement,Algorithm,30,4
+31,What is the 'black box' concept in application software?,A way to hide the source code,Viewing an app purely by its inputs and outputs without knowing the internals,A piece of hardware,The data layer of an app,30,2
+32,Spotify's recommendation engine that adjusts based on song likes is an example of what?,Static processing,A feedback loop,One-way data flow,Hardware acceleration,30,2
+33,Data sitting on a hard drive that is not being processed or transmitted is in which state?,Data in transit,Data in use,Data at rest,Data deleted,30,3
+34,Which encryption standard is most commonly used to protect data at rest?,MD5,AES-256,ROT13,Caesar Cipher,30,2
+35,A man-in-the-middle attack threatens which data state most directly?,Data at rest,Data in transit,Data in use,Cached data,30,2
+36,Which data state is generally considered the MOST vulnerable?,Data at rest,Data in transit,Data in use,All states equally vulnerable,30,3
+37,Which technology shields data even from the host operating system itself?,Anti-virus,Firewall,Trusted Execution Environment (TEE),RAID,30,3
+38,Which path is used when application data exits to another machine over a network?,GUI,API / Network packets,Hardware drivers,Display buffer,30,2
+39,Which encoding extends ASCII to support all world languages and is the most common on the web?,UTF-8,ASCII-7,ISO-8859-1,Base64,30,1
+40,A live database query running an active SELECT statement is in which data state?,Data at rest,Data in transit,Data in use,All three simultaneously,30,3
+41,What does API stand for?,Application Process Interface,Application Programming Interface,Automatic Protocol Interaction,Advanced Process Information,30,2
+42,Which HTTP method is used to retrieve data from a server?,POST,DELETE,GET,PUT,30,3
+43,Which is the most common data format for modern REST APIs?,XML,CSV,JSON,Plain text,30,3
+44,What does the HTTP status code 404 mean?,Server error,Unauthorised,Not Found,Successfully created,30,3
+45,Which type of API allows the server to push data to the client when an event occurs?,REST,SOAP,Webhook,GraphQL,30,3
+46,Which API style allows the client to specify exactly which fields it wants — avoiding over-fetching?,REST,SOAP,GraphQL,Webhook,30,3
+47,Which is the main purpose of API rate limiting?,Make APIs faster,Prevent abuse and protect server capacity,Encrypt data,Compress JSON responses,30,2
+48,Which protocol creates an encrypted tunnel for HTTPS?,FTP,TLS,UDP,DNS,30,2
+49,"Which protocol is used to download emails from a server, often deleting them from the server in the process?",SMTP,IMAP,POP3,HTTP,30,3
+50,Which protocol is best for live video conferencing?,TCP,UDP,FTP,SSH,30,2
+51,Which is the main difference between TCP and UDP?,TCP is faster than UDP,TCP guarantees delivery; UDP does not,UDP encrypts data; TCP does not,TCP is for emails only,30,2
+52,DNS translates human-readable domain names into what?,MAC addresses,IP addresses,HTTP requests,Hash values,30,2
+53,Roughly how many addresses does IPv4 support?,~4 billion,~4 thousand,~340 undecillion,~16 million,30,1
+54,What identifies a specific physical device on a local network?,IP address,MAC address,DNS record,TCP port,30,2
+55,Which device connects different networks together using IP addresses?,Switch,Router,Hub,Repeater,30,2
+56,What does each network packet contain?,Just the data,A header (with addresses and packet number) and a payload,Only the destination IP,An entire file,30,2
+57,Which is the standard wireless networking family?,IEEE 802.3,IEEE 802.11,IEEE 1394,RFC 791,30,2
+58,"In the TCP/IP model, which layer does Ethernet operate at?",Application,Transport,Internet,Network Access (Link),30,4
+59,What does HTTPS provide that HTTP does not?,Faster transmission,Encryption + authentication via TLS,Lossless compression,Multi-region routing,30,2
+60,What is a typical use of the SSH protocol?,Browsing websites,Sending emails,Encrypted remote access to a server's command line,Streaming video,30,3
+61,Which is a PHYSICAL security mitigation?,Firewall,CCTV,Encryption,Access rights,30,2
+62,Which authentication factor is 'something you are'?,Password,Smart card,Biometric (e.g. fingerprint),PIN,30,3
+63,What is the main purpose of an RFID access pass?,To encrypt data,To provide contactless physical entry and audit trails,To replace the keyboard,To run anti-malware scans,30,2
+64,What attack does CCTV best help prevent at a building entrance?,SQL injection,Tailgating (unauthorised follow-through),Phishing,DDoS,30,2
+65,What is the 'principle of least privilege'?,Give every user admin access,Give each user only the access they need to do their job,Always use guest accounts,Disable all permissions,30,2
+66,Which type of malware detection looks for KNOWN patterns in files?,Heuristic analysis,Behaviour-based,Signature-based,Machine learning,30,3
+67,What is fileless malware?,Malware delivered by email,"Malware that runs entirely in RAM, leaving no file on disk",Encrypted malware,Software piracy,30,2
+68,Which scenario is back-up most critical for?,Faster CPUs,Ransomware recovery without paying the ransom,More users on the system,Shorter passwords,30,2
+69,What are the three pillars of cryptography?,"Speed, cost, accuracy","Confidentiality, Integrity, Authenticity","Symmetric, asymmetric, hashing","Public, private, shared",30,2
+70,Which encryption uses the SAME key to lock and unlock?,Asymmetric,Symmetric,Hashing,RSA,30,2
+71,"In asymmetric encryption, which key is used to encrypt a message to someone?",Their public key,Their private key,Your public key,Your private key,30,1
+72,Why are passwords usually stored as hashes rather than plaintext?,Hashes save space,Hashing is one-way; if the database is stolen attackers cannot reverse the hash to get the password,Hashing makes login faster,It is required by HTTPS,30,2
+73,Which protocol provides encryption in transit on the modern web?,FTP,SMTP,TLS,ROT13,30,3
+74,A hardware firewall is BEST suited to:,Protecting a single laptop on public Wi-Fi,Protecting an entire office network or data centre,Encrypting personal files,Storing passwords,30,2
+75,What is 'deep packet inspection'?,Looking at the destination IP only,"Examining the data payload, not just the headers",A type of database query,A backup strategy,30,2
+76,2FA combines how many DIFFERENT factors?,One,Two,Three,Four,30,2
+77,How does 2FA help against credential stuffing?,Faster login,"Even if a leaked password is reused on another site, the second factor blocks the login",Encrypts the database,Hides the URL,30,2
+78,What is the role of a 'safe' in physical security mitigations?,Storing developer laptops,"Holding the most sensitive secrets — encryption keys, master credentials",Backing up databases,Authenticating users biometrically,30,2
+79,What is segregation of duties (the 'two-key rule')?,Each department has its own login,No single person can complete a sensitive process alone — it requires multiple approvers,Splitting code across files,Encrypting data with two keys,30,2
+80,A 6-digit code that changes every 30 seconds is an example of:,A signature,A TOTP (Time-based One-Time Password),A hash,A digital certificate,30,2
+81,What is the main purpose of testing application software?,Add features,Risk management — catch errors before they reach users,Reduce file size,Make it run faster,30,2
+82,What is the difference between verification and validation?,They are the same,Verification: does the code meet the spec? Validation: does it solve the user's problem?,Verification is manual; validation is automatic,Validation comes first,30,2
+83,Which test data type uses values at the absolute MIN or MAX of an allowed range?,Normal,Extreme,Erroneous,Random,30,2
+84,Why is erroneous test data used?,To prove the app crashes,"To prove the app handles invalid input gracefully (errors, not crashes) and resists attacks",Because users enter random keys,It tests the network only,30,2
+85,Which testing type checks that NEW code has not broken EXISTING features?,Unit,Integration,Regression,Fuzz,30,3
+86,Fuzz testing is best described as:,Testing the visual design,Feeding massive amounts of random/invalid data to find crashes,Manual usability checks,Testing audio quality,30,2
+87,Which testing focuses on whether the app can move between environments without data loss?,Load testing,Migration testing,Beta testing,Security testing,30,2
+88,Usability testing is typically conducted:,After release,"Late, with real customers","Early, while the design is still flexible",Only by developers,30,3
+89,Beta testing differs from usability testing because:,It uses no real users,"It happens at the end, with real users on their own devices, just before launch",It only tests load,It is performed by accountants,30,2
+90,Which install type creates a 'master image' to clone onto many machines?,Clean install,Ghost / image deployment,Repair install,Mobile install,30,2
+91,What does Sysprep do during ghost imaging?,Adds new files,"Strips unique identifiers (computer name, SIDs) so clones aren't 'twins'",Compresses the image,Encrypts the disk,30,2
+92,An UPGRADE install differs from a CLEAN install because:,Upgrade keeps your files and settings; clean wipes everything,Upgrade is slower,Clean install does not require a backup,Upgrade only works for games,30,1
+93,You add a language pack to a desktop app via a checkbox wizard. This is a:,Repair install,Modify install,Clean install,Cloud install,30,2
+94,Which install method is BEST for pushing a critical security patch to 500 office laptops overnight?,Manual USB install,Remote / network install,Cloud download,Ghost imaging only,30,2
+95,Unattended installation differs from remote install because:,Unattended uses a USB only,Unattended runs without prompts/clicks; remote describes how it gets there,They are the same,Unattended works only on Macs,30,2
+96,A mobile app downloaded from the App Store is automatically constrained from accessing other apps' data. This is called:,Encryption,Sandboxing,Hashing,Compression,30,2
+97,"Which policy explains how end-users should use a piece of software, defining prohibited activities?",Backup policy,Acceptable Use Policy (AUP),Code of Practice,User Guide,30,2
+98,Which is NOT typically content of an Application User Guide?,Getting started instructions,Troubleshooting and FAQ,Admin and security settings,Source code listings,30,4
+99,In which order is a backup typically RESTORED?,Code → infrastructure → data,Infrastructure → code → data,Data → code → infrastructure,Random — order doesn't matter,30,2
+100,Which policy covers 'function creep' — using collected data beyond original consent?,AUP,Use of Information,Backups,Codes of Practice,30,2
+101,Which UK Act criminalises unauthorised access to a computer system?,Data Protection Act 2018,Computer Misuse Act 1990,Freedom of Information Act 2000,PECR 2003,30,2
+102,Which is a main purpose of the Computer Misuse Act?,Force companies to provide refunds,Stop the trade of hacking tools,Govern direct marketing,Enable freedom of speech online,30,2
+103,What is the maximum prison sentence under the Computer Misuse Act for serious offences?,1 year,3 years,10 years,Up to life for terrorism-related impairment,30,4
+104,Approximately what is the maximum UK GDPR fine for a serious data breach?,"£100,000",£1 million,£17.5 million or 4% of global turnover (whichever is higher),Unlimited,30,3
+105,Which is NOT one of the seven UK GDPR / DPA principles?,"Lawfulness, fairness, transparency",Data minimisation,Profitability,Accuracy,30,3
+106,Which UK GDPR principle requires you to delete data that is no longer needed?,Accuracy,Data minimisation,Storage limitation,Transparency,30,3
+107,Within how long must a UK GDPR data breach be reported to the ICO?,24 hours,72 hours,1 week,1 month,30,2
+108,Which UK GDPR right allows an individual to request a copy of all personal data held about them?,Right to erasure,Right to portability,Right of access (Subject Access Request),Right to rectification,30,3
+109,"Which UK law forces public bodies (NHS, police, councils) to disclose information on request?",Computer Misuse Act,Data Protection Act,Freedom of Information Act,PECR,30,3
+110,What is 'applicant blindness' under FOIA?,Public bodies cannot see who is asking,Authorities must treat every request equally regardless of who is asking or why,Only journalists may make requests,Anonymous requests are banned,30,2
+111,What is the typical response deadline for a FOIA request?,48 hours,20 working days,1 calendar month,1 year,30,2
+112,"Which UK regulation specifically governs cookies, spam emails and marketing texts?",DPA 2018,UK GDPR,PECR 2003,FOIA 2000,30,3
+113,"In a soft opt-in under PECR, an existing customer:",Must always re-consent in writing,Can be marketed to about similar products without fresh consent if given a clear opt-out,Can never be contacted,Must pay for marketing emails,30,2
+114,Which best describes the relationship between PECR and UK GDPR?,PECR replaces UK GDPR,PECR provides specific rules for electronic communications and takes precedence to avoid double-regulation,UK GDPR overrides PECR completely,They have no relationship,30,2
+115,What does ICO stand for?,Internet Crime Office,Information Commissioner's Office,International Cybersecurity Organisation,Investment Compliance Office,30,2
+116,Which acts/regulations does the ICO oversee?,"DPA, UK GDPR, PECR and FOIA",Only DPA,Only UK GDPR,CMA and FOIA only,30,1
+117,Which is NOT a main role of the ICO?,Issuing fines,Providing guidance,Maintaining the Data Protection Fee register,Sentencing convicts to prison,30,4
+118,Which compliance step satisfies the UK GDPR principle of 'accuracy'?,Encrypting all data,Letting users view and correct their personal information,Deleting data after 30 days,Sharing data with third parties,30,2
+119,Failure to comply with a FOIA Decision Notice can result in:,A maximum £500 fine only,Contempt of court — unlimited fines and possible imprisonment,No legal consequences,Loss of internet access only,30,2
+120,Which UK GDPR principle requires you to keep records and demonstrate compliance?,Accuracy,Lawfulness,Accountability,Storage limitation,30,3
+121,Which characteristic best describes hybrid platform applications such as React Native apps?,They run only in a web browser,They share one codebase that compiles to multiple native platforms,They cannot access device hardware,They require a desktop installation,30,2
+122,Which input method is MOST relevant for a tablet app design?,Keyboard and mouse,Touch screen with on-screen keyboard,Punched card,Joystick only,30,2
+123,Which device factor is MOST important for an IoT sensor running on a coin-cell battery?,Screen resolution,Power efficiency,Number of cores,File system size,30,2
+124,Which storage type is BEST for a write-once compliance archive that must be cheap and held for 7 years?,Block,File,Object (with archive tier),DBaaS,30,3
+125,Which optical media is now largely outdated for general data storage?,SSD,CD/DVD,SD card,NAS,30,2
+126,What is one key disadvantage of a private cloud for a small business?,Cannot run Linux,Expensive — scaling means buying more hardware,No data ownership,Cannot connect to the internet,30,2
+127,Which is a typical consequence of NOT considering offline use when designing a mobile app?,The app uses less storage,Users on tubes/planes/poor signal cannot use the app at all,The app becomes faster,The app becomes more secure,30,2
+128,Which storage characteristic does file storage have that object storage does NOT?,Massively scalable,Hierarchical folder structure with edit-in-place,Custom metadata,Pay-per-GB pricing,30,2
+129,Why might a games company prefer block storage for its game servers?,Block storage is cheap and slow,Block storage offers the lowest latency and supports demanding read/write,Block storage is publicly accessible by URL,Block storage automatically replicates worldwide,30,2
+130,Which factor most affects a smartwatch app's design constraints compared to a phone app?,Larger storage,Far smaller screen and limited input,Always plugged in,Unlimited battery,30,2
+131,What is the result of converting decimal 255 to hexadecimal?,FF,100,255,AA,30,1
+132,Which file format uses LOSSLESS compression?,JPEG,MP3,PNG,MPG,30,3
+133,Why does Unicode exist when ASCII already maps characters to numbers?,Unicode is faster,"Unicode supports all world languages, not just English",Unicode is smaller,Unicode is more secure,30,2
+134,What is the role of immutability in a string data type?,The string can be edited in place efficiently,Once created the string cannot be modified — operations create a new string,Strings cannot store numbers,Strings cannot have spaces,30,2
+135,Which is NOT one of the four data conversion stages?,Data Collection,Processing,Contextualisation,Encryption,30,4
+136,Which output type best matches haptic feedback?,Number,Text,Movement,Static image,30,3
+137,"In a hospital app, what is the LIKELIEST risk to data in transit?",A USB drive being lost,Network eavesdropping or man-in-the-middle attacks,Bit rot on a disk,Password being typed wrongly,30,2
+138,What does 'process isolation' protect data in use against?,Power loss,One process reading another's memory,Disk theft,DDoS,30,2
+139,Which combination is the strongest example of contextualised information?,The number 25,'25' on a sticky note,'Current temperature in London: 25°C',"[25, 30, 35]",30,3
+140,Which is the BEST example of the 'wisdom' tier of the DIKW pyramid?,Logging the temperature,Calculating the average temperature,Knowing temperature affects sales,Choosing to stock more cold drinks based on next week's heatwave forecast,30,4
+141,What does the HTTP status code 201 mean?,OK,Created,Accepted,Forbidden,30,2
+142,What does the HTTP status code 401 indicate?,Server crashed,Authentication required,Resource not found,Bad request,30,2
+143,Which authentication mechanism is commonly used by 'Login with Google'?,Basic auth,API keys,OAuth tokens,Anonymous access,30,3
+144,What is the role of an API key?,To encrypt the request,To identify the calling application and let the API track usage,To store user passwords,To proxy requests,30,2
+145,Which is NOT a key concept of REST APIs?,Stateless,Standard HTTP methods,JSON or XML responses,Persistent connections that store session data on the server,30,4
+146,What is an IPv6 address typically written in?,Decimal dotted-quads,Hexadecimal groups separated by colons,Binary,Latin letters only,30,2
+147,Which device assigns local IP addresses on a typical home network?,Switch,Router (via DHCP),Hub,Modem,30,2
+148,Which Wi-Fi security standard is most modern and most secure?,WEP,WPA,WPA2,WPA3,30,4
+149,What protocol does Ethernet use to manage simultaneous transmissions on a shared medium?,DHCP,CSMA/CD,ICMP,OAuth,30,2
+150,Which is the protocol for transferring files between systems?,DNS,FTP,SMTP,SSH,30,2
+151,Which physical control is BEST suited to preventing tailgating into a secure room?,CCTV alone,A mantrap (two-door swipe-controlled vestibule),Anti-malware,Hashing,30,2
+152,Which is a disadvantage of biometric authentication?,You can forget your fingerprint,Privacy concerns about storing biometric data,Biometrics never work,Biometrics are unhackable,30,2
+153,What is the main purpose of audit logging in access rights systems?,Make logins faster,Provide a forensic record of who did what and when,Encrypt user data,Free up disk space,30,2
+154,Which malware-detection technique flags suspicious BEHAVIOUR rather than known signatures?,Signature-based,Heuristic / behaviour-based,Hashing,DNS lookup,30,2
+155,Which is the best off-site backup strategy?,Backup to the same disk,Backup to a separate physical site or cloud,No backup,Print everything,30,2
+156,Why is symmetric encryption typically faster than asymmetric?,It uses larger keys,It uses simpler mathematical operations on a single shared key,It does not actually encrypt data,Asymmetric is faster,30,2
+157,Why is HTTPS important on a public coffee-shop Wi-Fi network?,It blocks all malware,It encrypts traffic so attackers on the same Wi-Fi cannot read sensitive data,It speeds up the connection,It removes all ads,30,2
+158,What is a 'rootkit'?,A backup tool,Malware that hides at OS or boot level to evade detection,An encryption library,A type of firewall,30,2
+159,Which factor combination is MOST common for everyday 2FA in banking apps?,Two passwords,Password + phone-based code or push notification,Two fingerprints,Two security questions,30,2
+160,How can RFID tags inside a server rack help against 'evil maid' attacks?,They scan visitors at the door,Sensors detect unauthorised opening of the rack and can trigger alerts or auto-lock keys,They generate one-time passwords,They speed up backups,30,2
+161,What is the difference between retesting and regression testing?,They are the same,Retesting checks that a fix works; regression testing checks the fix did not break other features,Regression testing is manual; retesting is automatic,Retesting is performed by users only,30,2
+162,Which testing technique is BEST for predicting how the system behaves under massive simultaneous user load?,Unit testing,Load / stress testing,Beta testing,Static analysis,30,2
+163,"During fuzz testing, what would a buffer overflow indicate?",The app is correctly handling all input,A memory boundary was crossed — a serious security vulnerability,The user typed too quickly,The network failed,30,2
+164,Which install method is MOST appropriate for a developer pushing dozens of microservice updates per day?,Manual disc install,CI/CD unattended automated install,Optical media,Walk to each server,30,2
+165,Which platform install requires going through Apple App Store policies?,Desktop install,iOS mobile install,Linux install,Windows install,30,2
+166,What does a 'Definition of Done' (DoD) usually require?,Just compiles,"Code merged, tests passing, documentation updated, peer review approved",Deployment to production only,Verbal team agreement,30,2
+167,Which is NOT typical content of a Code of Practice?,Coding standards,Security by design,Marketing budget,Testing and QA expectations,30,3
+168,Which describes the 'staying safe online' / OpSec policy for a development team?,Marketing on social media,"Identity & access security, secure environment management, safe social conduct",Selling user data,Disabling all logging,30,2
+169,Which scenario most justifies a CLEAN install of an OS?,A minor cosmetic glitch,Repeated severe instability or after malware infection,Installing one new font,Adjusting timezone,30,2
+170,What is a sensible reason to test backup RESTORATION regularly?,Backups always work,Untested backups are not real backups — restoration may fail when you need it most,To increase storage cost,Backups age like wine,30,2
+171,Which is an 'unauthorised access' offence under the CMA?,Logging into your own account,Using a colleague's password to peek at HR records without permission,Reading a public web page,Sharing a meme,30,2
+172,Which CMA-related action targets the supply side of cybercrime?,Stopping stalking,Criminalising the trade or distribution of hacking tools,Banning encryption,Banning anti-virus software,30,2
+173,Which DPA / UK GDPR principle is most directly violated by collecting full date of birth when only year is needed?,Accuracy,Data minimisation,Storage limitation,Lawfulness,30,2
+174,Which UK GDPR concept allows individuals to request deletion of their data?,Right of access,Right to erasure ('right to be forgotten'),Right to portability,Right to rectification,30,2
+175,Which act covers public bodies disclosing information to the public?,DPA,UK GDPR,FOIA,CMA,30,3
+176,What is a 'public interest test' under FOIA?,Testing a public website,"A judgement that information must be released even if exempt, where benefit outweighs harm",An exam,An audit,30,2
+177,Which is a key 2026 PECR change in the UK?,Cookies are banned,"Some 'low-risk' cookies (e.g. first-party analytics, dark mode) no longer need consent banners",All emails must be unencrypted,Companies must publicise customer addresses,30,2
+178,"What is the key compliance step a developer must take for a third-party tracking pixel (e.g. Meta, Google) under PECR?",Ignore it — it's their responsibility,Obtain valid user consent before loading the pixel; the developer is responsible,Use only HTTP,Use only JavaScript,30,2
+179,What is the typical level of fine the ICO levies for serious PECR breaches under recent rules?,Maximum £100,"Maximum £500,000 (historical)",Up to £17.5m or 4% global turnover (aligned with UK GDPR from 2026),No fines exist,30,3
+180,What does the ICO's Children's Code aim to protect?,School networks,Children's privacy when using online services,Children's exam grades,Toys,30,2
